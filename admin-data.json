@@ -1,25 +1,29 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-28 12:52 UTC",
+  "updated": "2026-11-28 21:39 UTC",
   "stale": false,
   "totals": {
-    "visitors": 468,
-    "pageviews": 475,
-    "sessions": 469,
-    "views24h": 88
+    "visitors": 493,
+    "pageviews": 500,
+    "sessions": 494,
+    "views24h": 113
   },
   "today": {
     "date": "2026-11-28",
-    "visitors": 39,
-    "views": 39,
-    "sessions": 39,
+    "visitors": 64,
+    "views": 64,
+    "sessions": 64,
     "pages": [
       [
         "/",
-        2
+        3
       ],
       [
         "/deals/acer-67w-usb-c-usb-a-gan-laptop-mobile-charger-free-c-c.html",
+        2
+      ],
+      [
+        "/deals/apple-airpods-pro-3-with-magsafe-case-mfhp4zm-a-discount-at.html",
         2
       ],
       [
@@ -29,27 +33,37 @@
       [
         "/deals/boss-men-s-relegant-shirt-3-colours-limited-sizes-w-code.html",
         2
-      ],
-      [
-        "/deals/chiq-jkw75883w-a-rated-7kg-1200rpm-washing-machine-with-bldc.html",
-        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        38
+        62
       ],
       [
         "bizidex",
+        1
+      ],
+      [
+        "Google",
         1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        38,
+        61,
         "SG"
+      ],
+      [
+        "Cambodia",
+        1,
+        "KH"
+      ],
+      [
+        "United Kingdom",
+        1,
+        "GB"
       ],
       [
         "United States",
@@ -61,14 +75,14 @@
   "sources": [
     [
       "Direct",
-      452
-    ],
-    [
-      "aocr.org",
-      7
+      476
     ],
     [
       "Google",
+      8
+    ],
+    [
+      "aocr.org",
       7
     ],
     [
@@ -83,7 +97,7 @@
   "countries": [
     [
       "Singapore",
-      290,
+      313,
       "SG"
     ],
     [
@@ -98,7 +112,7 @@
     ],
     [
       "United Kingdom",
-      8,
+      9,
       "GB"
     ],
     [
@@ -120,7 +134,7 @@
   "pages": [
     [
       "/",
-      62
+      63
     ],
     [
       "/brands/",
@@ -180,6 +194,6 @@
     83,
     28,
     49,
-    39
+    64
   ]
 }
