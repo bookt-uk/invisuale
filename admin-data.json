@@ -1,46 +1,76 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-29 02:58 UTC",
+  "updated": "2026-11-29 13:12 UTC",
   "stale": false,
   "totals": {
-    "visitors": 492,
-    "pageviews": 499,
-    "sessions": 493,
-    "views24h": 77
+    "visitors": 521,
+    "pageviews": 528,
+    "sessions": 522,
+    "views24h": 106
   },
   "today": {
     "date": "2026-11-29",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 31,
+    "views": 31,
+    "sessions": 31,
     "pages": [
       [
         "/",
-        1
+        3
+      ],
+      [
+        "/deals/aero-pistachio-block-90g-york.html",
+        2
+      ],
+      [
+        "/deals/anker-100w-foldable-c-charger-refurbished-w-code-sold-by-ank.html",
+        2
       ],
       [
         "/deals/chad-valley-toys-extra-10-off-w-code-eg-wooden-classic-kitch.html",
-        1
+        2
+      ],
+      [
+        "/deals/cyberpower-gaming-pc-32gb-ddr5-rgb-ram-amd-ryzen-7-9800x3d-p.html",
+        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        29
+      ],
+      [
+        "bizidex",
+        1
+      ],
+      [
+        "serpcraft.online",
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        29,
         "SG"
+      ],
+      [
+        "Argentina",
+        1,
+        "AR"
+      ],
+      [
+        "China",
+        1,
+        "CN"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      474
+      501
     ],
     [
       "Google",
@@ -52,6 +82,10 @@
     ],
     [
       "bizidex",
+      2
+    ],
+    [
+      "serpcraft.online",
       1
     ],
     [
@@ -62,7 +96,7 @@
   "countries": [
     [
       "Singapore",
-      311,
+      338,
       "SG"
     ],
     [
@@ -72,7 +106,7 @@
     ],
     [
       "China",
-      35,
+      36,
       "CN"
     ],
     [
@@ -99,7 +133,7 @@
   "pages": [
     [
       "/",
-      64
+      66
     ],
     [
       "/brands/",
@@ -159,6 +193,6 @@
     28,
     49,
     75,
-    2
+    31
   ]
 }
