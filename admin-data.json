@@ -1,85 +1,50 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-28 21:39 UTC",
+  "updated": "2026-11-29 02:58 UTC",
   "stale": false,
   "totals": {
-    "visitors": 493,
-    "pageviews": 500,
-    "sessions": 494,
-    "views24h": 113
+    "visitors": 492,
+    "pageviews": 499,
+    "sessions": 493,
+    "views24h": 77
   },
   "today": {
-    "date": "2026-11-28",
-    "visitors": 64,
-    "views": 64,
-    "sessions": 64,
+    "date": "2026-11-29",
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
     "pages": [
       [
         "/",
-        3
+        1
       ],
       [
-        "/deals/acer-67w-usb-c-usb-a-gan-laptop-mobile-charger-free-c-c.html",
-        2
-      ],
-      [
-        "/deals/apple-airpods-pro-3-with-magsafe-case-mfhp4zm-a-discount-at.html",
-        2
-      ],
-      [
-        "/deals/apple-watch-ultra-3-gps-cellular-49mm-trail-loop-m-l-blue-mi.html",
-        2
-      ],
-      [
-        "/deals/boss-men-s-relegant-shirt-3-colours-limited-sizes-w-code.html",
-        2
+        "/deals/chad-valley-toys-extra-10-off-w-code-eg-wooden-classic-kitch.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        62
-      ],
-      [
-        "bizidex",
-        1
-      ],
-      [
-        "Google",
-        1
+        2
       ]
     ],
     "countries": [
       [
         "Singapore",
-        61,
+        2,
         "SG"
-      ],
-      [
-        "Cambodia",
-        1,
-        "KH"
-      ],
-      [
-        "United Kingdom",
-        1,
-        "GB"
-      ],
-      [
-        "United States",
-        1,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      476
+      474
     ],
     [
       "Google",
-      8
+      9
     ],
     [
       "aocr.org",
@@ -97,7 +62,7 @@
   "countries": [
     [
       "Singapore",
-      313,
+      311,
       "SG"
     ],
     [
@@ -112,7 +77,7 @@
     ],
     [
       "United Kingdom",
-      9,
+      10,
       "GB"
     ],
     [
@@ -134,7 +99,7 @@
   "pages": [
     [
       "/",
-      63
+      64
     ],
     [
       "/brands/",
@@ -157,7 +122,7 @@
       6
     ],
     [
-      "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
+      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       5
     ],
     [
@@ -166,7 +131,6 @@
     ]
   ],
   "daily": [
-    14,
     14,
     6,
     1,
@@ -194,6 +158,7 @@
     83,
     28,
     49,
-    64
+    75,
+    2
   ]
 }
