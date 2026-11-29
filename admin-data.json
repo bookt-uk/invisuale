@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-29 13:12 UTC",
+  "updated": "2026-11-29 21:39 UTC",
   "stale": false,
   "totals": {
-    "visitors": 521,
-    "pageviews": 528,
-    "sessions": 522,
-    "views24h": 106
+    "visitors": 524,
+    "pageviews": 532,
+    "sessions": 525,
+    "views24h": 110
   },
   "today": {
     "date": "2026-11-29",
-    "visitors": 31,
-    "views": 31,
-    "sessions": 31,
+    "visitors": 34,
+    "views": 35,
+    "sessions": 34,
     "pages": [
       [
         "/",
@@ -27,21 +27,25 @@
         2
       ],
       [
-        "/deals/chad-valley-toys-extra-10-off-w-code-eg-wooden-classic-kitch.html",
+        "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
         2
       ],
       [
-        "/deals/cyberpower-gaming-pc-32gb-ddr5-rgb-ram-amd-ryzen-7-9800x3d-p.html",
+        "/deals/chad-valley-toys-extra-10-off-w-code-eg-wooden-classic-kitch.html",
         2
       ]
     ],
     "sources": [
       [
         "Direct",
-        29
+        31
       ],
       [
         "bizidex",
+        1
+      ],
+      [
+        "Google",
         1
       ],
       [
@@ -52,7 +56,7 @@
     "countries": [
       [
         "Singapore",
-        29,
+        31,
         "SG"
       ],
       [
@@ -64,17 +68,22 @@
         "China",
         1,
         "CN"
+      ],
+      [
+        "United Kingdom",
+        1,
+        "GB"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      501
+      503
     ],
     [
       "Google",
-      9
+      10
     ],
     [
       "aocr.org",
@@ -96,7 +105,7 @@
   "countries": [
     [
       "Singapore",
-      338,
+      340,
       "SG"
     ],
     [
@@ -111,7 +120,7 @@
     ],
     [
       "United Kingdom",
-      10,
+      11,
       "GB"
     ],
     [
@@ -152,12 +161,12 @@
       10
     ],
     [
-      "/categories/electronics.html",
-      6
+      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
+      7
     ],
     [
-      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      5
+      "/categories/electronics.html",
+      6
     ],
     [
       "/brands/mychway.html",
@@ -193,6 +202,6 @@
     28,
     49,
     75,
-    31
+    35
   ]
 }
