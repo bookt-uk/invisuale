@@ -1,26 +1,73 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-30 03:19 UTC",
+  "updated": "2026-11-30 15:12 UTC",
   "stale": false,
   "totals": {
-    "visitors": 516,
-    "pageviews": 524,
-    "sessions": 517,
-    "views24h": 41
+    "visitors": 538,
+    "pageviews": 548,
+    "sessions": 539,
+    "views24h": 65
   },
   "today": {
     "date": "2026-11-30",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 22,
+    "views": 24,
+    "sessions": 22,
+    "pages": [
+      [
+        "/",
+        3
+      ],
+      [
+        "/deals/hoka-black-friday-up-to-40-off-extra-10-w-code-e-g-clifton-1.html",
+        2
+      ],
+      [
+        "/deals/sony-wh-1000xm5-premium-wireless-noise-cancelling-headphones.html",
+        2
+      ],
+      [
+        "/black-friday/",
+        1
+      ],
+      [
+        "/categories/electronics.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        22
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        19,
+        "SG"
+      ],
+      [
+        "",
+        1,
+        ""
+      ],
+      [
+        "China",
+        1,
+        "CN"
+      ],
+      [
+        "Vietnam",
+        1,
+        "VN"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      494
+      516
     ],
     [
       "Google",
@@ -46,7 +93,7 @@
   "countries": [
     [
       "Singapore",
-      337,
+      356,
       "SG"
     ],
     [
@@ -56,7 +103,7 @@
     ],
     [
       "China",
-      35,
+      36,
       "CN"
     ],
     [
@@ -70,20 +117,24 @@
       "HK"
     ],
     [
+      "Vietnam",
+      6,
+      "VN"
+    ],
+    [
       "(not set)",
       5,
       "(not set)"
-    ],
-    [
-      "Vietnam",
-      5,
-      "VN"
     ]
   ],
   "pages": [
     [
       "/",
-      64
+      67
+    ],
+    [
+      "/black-friday/",
+      11
     ],
     [
       "/brands/",
@@ -92,10 +143,6 @@
     [
       "/codes/",
       11
-    ],
-    [
-      "/black-friday/",
-      10
     ],
     [
       "/guides/",
@@ -107,7 +154,7 @@
     ],
     [
       "/categories/electronics.html",
-      6
+      7
     ],
     [
       "/brands/mychway.html",
@@ -142,6 +189,7 @@
     28,
     49,
     75,
-    41
+    41,
+    24
   ]
 }
