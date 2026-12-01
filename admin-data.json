@@ -1,77 +1,67 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-11-30 15:12 UTC",
+  "updated": "2026-12-01 06:41 UTC",
   "stale": false,
   "totals": {
-    "visitors": 538,
-    "pageviews": 548,
-    "sessions": 539,
-    "views24h": 65
+    "visitors": 614,
+    "pageviews": 625,
+    "sessions": 616,
+    "views24h": 107
   },
   "today": {
-    "date": "2026-11-30",
-    "visitors": 22,
-    "views": 24,
-    "sessions": 22,
+    "date": "2026-12-01",
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
     "pages": [
       [
         "/",
-        3
-      ],
-      [
-        "/deals/hoka-black-friday-up-to-40-off-extra-10-w-code-e-g-clifton-1.html",
-        2
-      ],
-      [
-        "/deals/sony-wh-1000xm5-premium-wireless-noise-cancelling-headphones.html",
-        2
-      ],
-      [
-        "/black-friday/",
         1
       ],
       [
-        "/categories/electronics.html",
+        "/deals/10000btu-portable-air-conditioning-unit-with-heat-function-w.html",
+        1
+      ],
+      [
+        "/deals/50-off-oakley-selection-using-code-39-pairs-off-skiing-cycli.html",
+        1
+      ],
+      [
+        "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
+        1
+      ],
+      [
+        "/deals/hisense-100e78stuk-pro-100-inch-qled-4k-uhd-smart-tv.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        22
+        8
       ]
     ],
     "countries": [
       [
         "Singapore",
-        19,
+        7,
         "SG"
       ],
       [
-        "",
+        "United States",
         1,
-        ""
-      ],
-      [
-        "China",
-        1,
-        "CN"
-      ],
-      [
-        "Vietnam",
-        1,
-        "VN"
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      516
+      590
     ],
     [
       "Google",
-      11
+      12
     ],
     [
       "aocr.org",
@@ -79,7 +69,7 @@
     ],
     [
       "bizidex",
-      2
+      3
     ],
     [
       "serpcraft.online",
@@ -93,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      356,
+      431,
       "SG"
     ],
     [
       "United States",
-      79,
+      80,
       "US"
     ],
     [
@@ -108,7 +98,7 @@
     ],
     [
       "United Kingdom",
-      12,
+      13,
       "GB"
     ],
     [
@@ -130,7 +120,7 @@
   "pages": [
     [
       "/",
-      67
+      68
     ],
     [
       "/black-friday/",
@@ -142,15 +132,15 @@
     ],
     [
       "/codes/",
-      11
-    ],
-    [
-      "/guides/",
       10
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      8
+      10
+    ],
+    [
+      "/guides/",
+      10
     ],
     [
       "/categories/electronics.html",
@@ -162,7 +152,6 @@
     ]
   ],
   "daily": [
-    6,
     1,
     5,
     10,
@@ -190,6 +179,7 @@
     49,
     75,
     41,
-    24
+    99,
+    8
   ]
 }
