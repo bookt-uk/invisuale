@@ -1,63 +1,67 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-02 05:40 UTC",
+  "updated": "2026-12-03 06:57 UTC",
   "stale": false,
   "totals": {
-    "visitors": 637,
-    "pageviews": 649,
-    "sessions": 641,
-    "views24h": 33
+    "visitors": 692,
+    "pageviews": 704,
+    "sessions": 696,
+    "views24h": 63
   },
   "today": {
-    "date": "2026-12-02",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
+    "date": "2026-12-03",
+    "visitors": 16,
+    "views": 16,
+    "sessions": 16,
     "pages": [
       [
-        "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
+        "/black-friday/ttfone.html",
+        2
+      ],
+      [
+        "/deals/star-trek-voyager-across-the-unknown-deluxe-edition-ps5.html",
+        2
+      ],
+      [
+        "/black-friday/8wines.html",
         1
       ],
       [
-        "/deals/solo-cruise-p-o-azura-with-flights-and-transfers-7-nights-ca.html",
+        "/black-friday/beauty.html",
         1
       ],
       [
-        "/deals/the-blood-of-dawnwalker-pc-steam.html",
+        "/black-friday/broadband-phones.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
-      ],
-      [
-        "Google",
-        1
+        16
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        15,
         "SG"
       ],
       [
-        "United Kingdom",
+        "United States",
         1,
-        "GB"
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      610
+      663
     ],
     [
       "Google",
-      15
+      17
     ],
     [
       "aocr.org",
@@ -79,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      451,
+      500,
       "SG"
     ],
     [
       "United States",
-      80,
+      84,
       "US"
     ],
     [
@@ -94,18 +98,18 @@
     ],
     [
       "United Kingdom",
-      17,
+      19,
       "GB"
+    ],
+    [
+      "Hong Kong",
+      7,
+      "HK"
     ],
     [
       "(not set)",
       6,
       "(not set)"
-    ],
-    [
-      "Hong Kong",
-      6,
-      "HK"
     ],
     [
       "Vietnam",
@@ -116,11 +120,11 @@
   "pages": [
     [
       "/",
-      68
+      70
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      14
+      16
     ],
     [
       "/black-friday/",
@@ -132,11 +136,11 @@
     ],
     [
       "/codes/",
-      10
+      11
     ],
     [
       "/guides/",
-      9
+      10
     ],
     [
       "/categories/electronics.html",
@@ -148,7 +152,6 @@
     ]
   ],
   "daily": [
-    5,
     10,
     3,
     24,
@@ -176,6 +179,7 @@
     41,
     99,
     30,
-    3
+    47,
+    16
   ]
 }
