@@ -1,55 +1,55 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-03 06:57 UTC",
+  "updated": "2026-12-04 06:49 UTC",
   "stale": false,
   "totals": {
-    "visitors": 692,
-    "pageviews": 704,
-    "sessions": 696,
-    "views24h": 63
+    "visitors": 704,
+    "pageviews": 716,
+    "sessions": 707,
+    "views24h": 38
   },
   "today": {
-    "date": "2026-12-03",
-    "visitors": 16,
-    "views": 16,
-    "sessions": 16,
+    "date": "2026-12-04",
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
     "pages": [
       [
-        "/black-friday/ttfone.html",
+        "/",
         2
       ],
       [
-        "/deals/star-trek-voyager-across-the-unknown-deluxe-edition-ps5.html",
-        2
-      ],
-      [
-        "/black-friday/8wines.html",
+        "/black-friday/gaming.html",
         1
       ],
       [
-        "/black-friday/beauty.html",
+        "/deals/20-pack-non-slip-hangers-durable-slimline-design-for-space-s.html",
         1
       ],
       [
-        "/black-friday/broadband-phones.html",
+        "/deals/aca-neogeo-sale-10-nintendo-switch-games-for-3-14-each-fatal.html",
+        1
+      ],
+      [
+        "/deals/don-t-starve-pocket-edition-android-game-app.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        16
+        8
       ]
     ],
     "countries": [
       [
         "Singapore",
-        15,
+        6,
         "SG"
       ],
       [
         "United States",
-        1,
+        2,
         "US"
       ]
     ]
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      663
+      675
     ],
     [
       "Google",
@@ -83,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      500,
+      514,
       "SG"
     ],
     [
       "United States",
-      84,
+      81,
       "US"
     ],
     [
@@ -152,7 +152,6 @@
     ]
   ],
   "daily": [
-    10,
     3,
     24,
     16,
@@ -180,6 +179,7 @@
     99,
     30,
     47,
-    16
+    30,
+    8
   ]
 }
