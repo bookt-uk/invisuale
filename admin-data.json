@@ -1,21 +1,25 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-04 06:49 UTC",
+  "updated": "2026-12-04 16:52 UTC",
   "stale": false,
   "totals": {
-    "visitors": 704,
-    "pageviews": 716,
-    "sessions": 707,
-    "views24h": 38
+    "visitors": 715,
+    "pageviews": 727,
+    "sessions": 719,
+    "views24h": 49
   },
   "today": {
     "date": "2026-12-04",
-    "visitors": 8,
-    "views": 8,
-    "sessions": 8,
+    "visitors": 19,
+    "views": 19,
+    "sessions": 19,
     "pages": [
       [
         "/",
+        2
+      ],
+      [
+        "/deals/bareminerals-complexion-rescue-concealer-10ml-also-available.html",
         2
       ],
       [
@@ -23,33 +27,33 @@
         1
       ],
       [
-        "/deals/20-pack-non-slip-hangers-durable-slimline-design-for-space-s.html",
+        "/categories/broadband-phone-contracts.html",
         1
       ],
       [
-        "/deals/aca-neogeo-sale-10-nintendo-switch-games-for-3-14-each-fatal.html",
-        1
-      ],
-      [
-        "/deals/don-t-starve-pocket-edition-android-game-app.html",
+        "/categories/services-contracts.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        8
+        19
+      ],
+      [
+        "(not set)",
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        6,
+        15,
         "SG"
       ],
       [
         "United States",
-        2,
+        4,
         "US"
       ]
     ]
@@ -57,7 +61,7 @@
   "sources": [
     [
       "Direct",
-      675
+      686
     ],
     [
       "Google",
@@ -72,6 +76,10 @@
       3
     ],
     [
+      "(not set)",
+      1
+    ],
+    [
       "serpcraft.online",
       1
     ],
@@ -83,12 +91,12 @@
   "countries": [
     [
       "Singapore",
-      514,
+      523,
       "SG"
     ],
     [
       "United States",
-      81,
+      83,
       "US"
     ],
     [
@@ -180,6 +188,6 @@
     30,
     47,
     30,
-    8
+    19
   ]
 }
