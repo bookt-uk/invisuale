@@ -1,26 +1,73 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-05 00:50 UTC",
+  "updated": "2026-12-05 10:31 UTC",
   "stale": false,
   "totals": {
-    "visitors": 731,
-    "pageviews": 743,
-    "sessions": 735,
-    "views24h": 38
+    "visitors": 751,
+    "pageviews": 763,
+    "sessions": 755,
+    "views24h": 58
   },
   "today": {
     "date": "2026-12-05",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 18,
+    "views": 18,
+    "sessions": 18,
+    "pages": [
+      [
+        "/brands/mychway.html",
+        3
+      ],
+      [
+        "/deals/betteryou-magnesium-sleep-oil-body-spray-supplement-with-lav.html",
+        2
+      ],
+      [
+        "/",
+        1
+      ],
+      [
+        "/brands/",
+        1
+      ],
+      [
+        "/deals/3-nts-2-adults-s-c-superior-apartment-17-20-dec-lanzarote-34.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        18
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        15,
+        "SG"
+      ],
+      [
+        "Japan",
+        1,
+        "JP"
+      ],
+      [
+        "United States",
+        1,
+        "US"
+      ],
+      [
+        "Venezuela",
+        1,
+        "VE"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      702
+      722
     ],
     [
       "Google",
@@ -50,12 +97,12 @@
   "countries": [
     [
       "Singapore",
-      537,
+      554,
       "SG"
     ],
     [
       "United States",
-      83,
+      84,
       "US"
     ],
     [
@@ -87,18 +134,18 @@
   "pages": [
     [
       "/",
-      70
+      71
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       16
     ],
     [
-      "/black-friday/",
-      11
+      "/brands/",
+      12
     ],
     [
-      "/brands/",
+      "/black-friday/",
       11
     ],
     [
@@ -110,12 +157,12 @@
       10
     ],
     [
-      "/categories/electronics.html",
+      "/brands/mychway.html",
       7
     ],
     [
-      "/brands/mychway.html",
-      4
+      "/categories/electronics.html",
+      7
     ]
   ],
   "daily": [
@@ -146,6 +193,7 @@
     30,
     47,
     30,
-    38
+    40,
+    18
   ]
 }
