@@ -1,73 +1,82 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-05 10:31 UTC",
+  "updated": "2026-12-05 20:19 UTC",
   "stale": false,
   "totals": {
-    "visitors": 751,
-    "pageviews": 763,
-    "sessions": 755,
-    "views24h": 58
+    "visitors": 782,
+    "pageviews": 794,
+    "sessions": 786,
+    "views24h": 89
   },
   "today": {
     "date": "2026-12-05",
-    "visitors": 18,
-    "views": 18,
-    "sessions": 18,
+    "visitors": 49,
+    "views": 49,
+    "sessions": 49,
     "pages": [
       [
         "/brands/mychway.html",
         3
       ],
       [
+        "/",
+        2
+      ],
+      [
         "/deals/betteryou-magnesium-sleep-oil-body-spray-supplement-with-lav.html",
         2
       ],
       [
-        "/",
-        1
+        "/deals/candy-kittens-loves-choriza-may-gourmet-vegan-gummy-sweets-1.html",
+        2
       ],
       [
-        "/brands/",
-        1
-      ],
-      [
-        "/deals/3-nts-2-adults-s-c-superior-apartment-17-20-dec-lanzarote-34.html",
-        1
+        "/deals/demon-s-souls-ps5-used-very-good-w-code-sold-by-musicmagpie.html",
+        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        18
+        48
+      ],
+      [
+        "google.com",
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        15,
+        38,
         "SG"
       ],
       [
-        "Japan",
-        1,
-        "JP"
-      ],
-      [
         "United States",
-        1,
+        3,
         "US"
       ],
       [
-        "Venezuela",
+        "Japan",
+        2,
+        "JP"
+      ],
+      [
+        "China",
         1,
-        "VE"
+        "CN"
+      ],
+      [
+        "Germany",
+        1,
+        "DE"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      722
+      752
     ],
     [
       "Google",
@@ -82,7 +91,7 @@
       3
     ],
     [
-      "(not set)",
+      "google.com",
       1
     ],
     [
@@ -97,33 +106,33 @@
   "countries": [
     [
       "Singapore",
-      554,
+      577,
       "SG"
     ],
     [
       "United States",
-      84,
+      86,
       "US"
     ],
     [
       "China",
-      36,
+      37,
       "CN"
     ],
     [
       "United Kingdom",
-      19,
+      20,
       "GB"
+    ],
+    [
+      "Hong Kong",
+      7,
+      "HK"
     ],
     [
       "(not set)",
       6,
       "(not set)"
-    ],
-    [
-      "Hong Kong",
-      6,
-      "HK"
     ],
     [
       "Vietnam",
@@ -134,7 +143,7 @@
   "pages": [
     [
       "/",
-      71
+      72
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -157,11 +166,11 @@
       10
     ],
     [
-      "/brands/mychway.html",
-      7
+      "/categories/electronics.html",
+      8
     ],
     [
-      "/categories/electronics.html",
+      "/brands/mychway.html",
       7
     ]
   ],
@@ -194,6 +203,6 @@
     47,
     30,
     40,
-    18
+    49
   ]
 }
