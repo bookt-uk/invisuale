@@ -1,67 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-04 16:52 UTC",
+  "updated": "2026-12-05 00:50 UTC",
   "stale": false,
   "totals": {
-    "visitors": 715,
-    "pageviews": 727,
-    "sessions": 719,
-    "views24h": 49
+    "visitors": 731,
+    "pageviews": 743,
+    "sessions": 735,
+    "views24h": 38
   },
   "today": {
-    "date": "2026-12-04",
-    "visitors": 19,
-    "views": 19,
-    "sessions": 19,
-    "pages": [
-      [
-        "/",
-        2
-      ],
-      [
-        "/deals/bareminerals-complexion-rescue-concealer-10ml-also-available.html",
-        2
-      ],
-      [
-        "/black-friday/gaming.html",
-        1
-      ],
-      [
-        "/categories/broadband-phone-contracts.html",
-        1
-      ],
-      [
-        "/categories/services-contracts.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        19
-      ],
-      [
-        "(not set)",
-        1
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        15,
-        "SG"
-      ],
-      [
-        "United States",
-        4,
-        "US"
-      ]
-    ]
+    "date": "2026-12-05",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      686
+      702
     ],
     [
       "Google",
@@ -91,7 +50,7 @@
   "countries": [
     [
       "Singapore",
-      523,
+      537,
       "SG"
     ],
     [
@@ -110,14 +69,14 @@
       "GB"
     ],
     [
-      "Hong Kong",
-      7,
-      "HK"
-    ],
-    [
       "(not set)",
       6,
       "(not set)"
+    ],
+    [
+      "Hong Kong",
+      6,
+      "HK"
     ],
     [
       "Vietnam",
@@ -160,7 +119,6 @@
     ]
   ],
   "daily": [
-    3,
     24,
     16,
     10,
@@ -188,6 +146,6 @@
     30,
     47,
     30,
-    19
+    38
   ]
 }
