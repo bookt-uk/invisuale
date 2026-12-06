@@ -1,42 +1,63 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-06 03:09 UTC",
+  "updated": "2026-12-06 13:15 UTC",
   "stale": false,
   "totals": {
-    "visitors": 808,
-    "pageviews": 820,
-    "sessions": 812,
-    "views24h": 99
+    "visitors": 823,
+    "pageviews": 835,
+    "sessions": 827,
+    "views24h": 114
   },
   "today": {
     "date": "2026-12-06",
-    "visitors": 1,
-    "views": 1,
-    "sessions": 1,
+    "visitors": 16,
+    "views": 16,
+    "sessions": 16,
     "pages": [
       [
-        "/deals/day-trip-return-flights-from-london-34-manchester-55-to-mila.html",
+        "/deals/colgate-cavity-protection-toothpaste-pump-100ml-w-voucher-1.html",
+        2
+      ],
+      [
+        "/deals/lego-dreamzzz-71495-2in1-mateo-vs-cyber-brain-mech-toy-free.html",
+        2
+      ],
+      [
+        "/",
+        1
+      ],
+      [
+        "/deals/3-nts-2-adults-s-c-superior-apartment-17-20-dec-lanzarote-34.html",
+        1
+      ],
+      [
+        "/deals/8-nights-2-adults-08-16-dec-5-hotel-b-b-junior-suite-tenerif.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        1
+        16
       ]
     ],
     "countries": [
       [
         "Singapore",
-        1,
+        15,
         "SG"
+      ],
+      [
+        "Japan",
+        1,
+        "JP"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      778
+      793
     ],
     [
       "Google",
@@ -66,7 +87,7 @@
   "countries": [
     [
       "Singapore",
-      626,
+      640,
       "SG"
     ],
     [
@@ -103,7 +124,7 @@
   "pages": [
     [
       "/",
-      71
+      72
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -163,6 +184,6 @@
     30,
     40,
     98,
-    1
+    16
   ]
 }
