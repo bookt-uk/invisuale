@@ -1,26 +1,63 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-07 03:18 UTC",
+  "updated": "2026-12-07 15:02 UTC",
   "stale": false,
   "totals": {
-    "visitors": 815,
-    "pageviews": 827,
-    "sessions": 819,
-    "views24h": 24
+    "visitors": 823,
+    "pageviews": 835,
+    "sessions": 827,
+    "views24h": 32
   },
   "today": {
     "date": "2026-12-07",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
+    "pages": [
+      [
+        "/brands/mychway.html",
+        1
+      ],
+      [
+        "/brands/sedley.html",
+        1
+      ],
+      [
+        "/categories/home-living.html",
+        1
+      ],
+      [
+        "/deals/3-x-morrisons-british-market-street-chicken-breast-crown-700.html",
+        1
+      ],
+      [
+        "/deals/50-off-on-selected-hotel-chocolat-gift-boxed-chocolates-5-or.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        8
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        7,
+        "SG"
+      ],
+      [
+        "Hong Kong",
+        1,
+        "HK"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      789
+      797
     ],
     [
       "Google",
@@ -50,7 +87,7 @@
   "countries": [
     [
       "Singapore",
-      642,
+      649,
       "SG"
     ],
     [
@@ -69,19 +106,19 @@
       "GB"
     ],
     [
-      "Vietnam",
-      6,
-      "VN"
-    ],
-    [
       "(not set)",
-      5,
+      6,
       "(not set)"
     ],
     [
       "Hong Kong",
-      5,
+      6,
       "HK"
+    ],
+    [
+      "Vietnam",
+      6,
+      "VN"
     ]
   ],
   "pages": [
@@ -106,12 +143,12 @@
       9
     ],
     [
-      "/codes/",
+      "/brands/mychway.html",
       8
     ],
     [
-      "/brands/mychway.html",
-      7
+      "/codes/",
+      8
     ],
     [
       "/categories/electronics.html",
@@ -146,6 +183,7 @@
     30,
     40,
     98,
-    24
+    24,
+    8
   ]
 }
