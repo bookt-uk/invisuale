@@ -1,68 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-06 21:46 UTC",
+  "updated": "2026-12-07 03:18 UTC",
   "stale": false,
   "totals": {
-    "visitors": 829,
-    "pageviews": 841,
-    "sessions": 833,
-    "views24h": 120
+    "visitors": 815,
+    "pageviews": 827,
+    "sessions": 819,
+    "views24h": 24
   },
   "today": {
-    "date": "2026-12-06",
-    "visitors": 22,
-    "views": 22,
-    "sessions": 22,
-    "pages": [
-      [
-        "/",
-        2
-      ],
-      [
-        "/deals/colgate-cavity-protection-toothpaste-pump-100ml-w-voucher-1.html",
-        2
-      ],
-      [
-        "/deals/lego-dreamzzz-71495-2in1-mateo-vs-cyber-brain-mech-toy-free.html",
-        2
-      ],
-      [
-        "/deals/regatta-men-s-thor-iii-full-zip-fleece-280gsm-zipped-pockets.html",
-        2
-      ],
-      [
-        "/deals/3-nts-2-adults-s-c-superior-apartment-17-20-dec-lanzarote-34.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        22
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        20,
-        "SG"
-      ],
-      [
-        "",
-        1,
-        ""
-      ],
-      [
-        "Japan",
-        1,
-        "JP"
-      ]
-    ]
+    "date": "2026-12-07",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      799
+      789
     ],
     [
       "Google",
@@ -70,7 +28,7 @@
     ],
     [
       "aocr.org",
-      7
+      3
     ],
     [
       "bizidex",
@@ -92,12 +50,12 @@
   "countries": [
     [
       "Singapore",
-      645,
+      642,
       "SG"
     ],
     [
       "United States",
-      68,
+      60,
       "US"
     ],
     [
@@ -111,45 +69,45 @@
       "GB"
     ],
     [
-      "Hong Kong",
-      7,
-      "HK"
-    ],
-    [
-      "(not set)",
-      6,
-      "(not set)"
-    ],
-    [
       "Vietnam",
       6,
       "VN"
+    ],
+    [
+      "(not set)",
+      5,
+      "(not set)"
+    ],
+    [
+      "Hong Kong",
+      5,
+      "HK"
     ]
   ],
   "pages": [
     [
       "/",
-      73
+      65
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       16
     ],
     [
-      "/brands/",
-      11
-    ],
-    [
       "/black-friday/",
       10
     ],
     [
-      "/codes/",
+      "/brands/",
       10
     ],
     [
       "/guides/",
-      10
+      9
+    ],
+    [
+      "/codes/",
+      8
     ],
     [
       "/brands/mychway.html",
@@ -161,7 +119,6 @@
     ]
   ],
   "daily": [
-    16,
     10,
     9,
     8,
@@ -189,6 +146,6 @@
     30,
     40,
     98,
-    22
+    24
   ]
 }
