@@ -1,26 +1,63 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-08 04:56 UTC",
+  "updated": "2026-12-08 18:05 UTC",
   "stale": false,
   "totals": {
-    "visitors": 820,
-    "pageviews": 832,
-    "sessions": 824,
-    "views24h": 15
+    "visitors": 826,
+    "pageviews": 838,
+    "sessions": 830,
+    "views24h": 21
   },
   "today": {
     "date": "2026-12-08",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 6,
+    "views": 6,
+    "sessions": 6,
+    "pages": [
+      [
+        "/categories/electronics.html",
+        1
+      ],
+      [
+        "/categories/health-beauty.html",
+        1
+      ],
+      [
+        "/codes/",
+        1
+      ],
+      [
+        "/deals/lego-star-wars-jango-fett-s-starship-75433-free-c-c.html",
+        1
+      ],
+      [
+        "/deals/sharp-2t-c40he3245kb-40-inch-smart-tv-hd-tivo-qled-quantum-d.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        6
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        3,
+        "SG"
+      ],
+      [
+        "United States",
+        3,
+        "US"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      797
+      803
     ],
     [
       "Google",
@@ -46,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      653,
+      656,
       "SG"
     ],
     [
       "United States",
-      59,
+      62,
       "US"
     ],
     [
@@ -102,16 +139,16 @@
       8
     ],
     [
+      "/codes/",
+      8
+    ],
+    [
       "/guides/",
       8
     ],
     [
-      "/codes/",
-      7
-    ],
-    [
       "/categories/electronics.html",
-      6
+      7
     ]
   ],
   "daily": [
@@ -142,6 +179,7 @@
     40,
     98,
     24,
-    15
+    15,
+    6
   ]
 }
