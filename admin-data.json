@@ -1,58 +1,21 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-07 15:02 UTC",
+  "updated": "2026-12-08 04:56 UTC",
   "stale": false,
   "totals": {
-    "visitors": 823,
-    "pageviews": 835,
-    "sessions": 827,
-    "views24h": 32
+    "visitors": 820,
+    "pageviews": 832,
+    "sessions": 824,
+    "views24h": 15
   },
   "today": {
-    "date": "2026-12-07",
-    "visitors": 8,
-    "views": 8,
-    "sessions": 8,
-    "pages": [
-      [
-        "/brands/mychway.html",
-        1
-      ],
-      [
-        "/brands/sedley.html",
-        1
-      ],
-      [
-        "/categories/home-living.html",
-        1
-      ],
-      [
-        "/deals/3-x-morrisons-british-market-street-chicken-breast-crown-700.html",
-        1
-      ],
-      [
-        "/deals/50-off-on-selected-hotel-chocolat-gift-boxed-chocolates-5-or.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        8
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        7,
-        "SG"
-      ],
-      [
-        "Hong Kong",
-        1,
-        "HK"
-      ]
-    ]
+    "date": "2026-12-08",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
@@ -62,10 +25,6 @@
     [
       "Google",
       17
-    ],
-    [
-      "aocr.org",
-      3
     ],
     [
       "bizidex",
@@ -87,17 +46,17 @@
   "countries": [
     [
       "Singapore",
-      649,
+      653,
       "SG"
     ],
     [
       "United States",
-      60,
+      59,
       "US"
     ],
     [
       "China",
-      32,
+      27,
       "CN"
     ],
     [
@@ -106,14 +65,14 @@
       "GB"
     ],
     [
-      "(not set)",
-      6,
-      "(not set)"
-    ],
-    [
       "Hong Kong",
       6,
       "HK"
+    ],
+    [
+      "Japan",
+      6,
+      "JP"
     ],
     [
       "Vietnam",
@@ -124,7 +83,7 @@
   "pages": [
     [
       "/",
-      65
+      61
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -132,14 +91,10 @@
     ],
     [
       "/black-friday/",
-      10
+      9
     ],
     [
       "/brands/",
-      10
-    ],
-    [
-      "/guides/",
       9
     ],
     [
@@ -147,16 +102,19 @@
       8
     ],
     [
-      "/codes/",
+      "/guides/",
       8
     ],
     [
-      "/categories/electronics.html",
+      "/codes/",
       7
+    ],
+    [
+      "/categories/electronics.html",
+      6
     ]
   ],
   "daily": [
-    10,
     9,
     8,
     13,
@@ -184,6 +142,6 @@
     40,
     98,
     24,
-    8
+    15
   ]
 }
