@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-09 04:41 UTC",
+  "updated": "2026-12-09 20:37 UTC",
   "stale": false,
   "totals": {
-    "visitors": 820,
-    "pageviews": 832,
-    "sessions": 824,
-    "views24h": 9
+    "visitors": 821,
+    "pageviews": 833,
+    "sessions": 825,
+    "views24h": 10
   },
   "today": {
     "date": "2026-12-09",
-    "visitors": 1,
-    "views": 1,
-    "sessions": 1,
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
     "pages": [
+      [
+        "/categories/home-living.html",
+        1
+      ],
       [
         "/deals/baylis-harding-strawberry-unicorn-candy-beauty-bag-gift-hand.html",
         1
@@ -22,7 +26,7 @@
     "sources": [
       [
         "Direct",
-        1
+        2
       ]
     ],
     "countries": [
@@ -30,13 +34,18 @@
         "Singapore",
         1,
         "SG"
+      ],
+      [
+        "United States",
+        1,
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      797
+      798
     ],
     [
       "Google",
@@ -67,7 +76,7 @@
     ],
     [
       "United States",
-      55,
+      56,
       "US"
     ],
     [
@@ -159,6 +168,6 @@
     24,
     15,
     8,
-    1
+    2
   ]
 }
