@@ -1,63 +1,42 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-08 18:05 UTC",
+  "updated": "2026-12-09 04:41 UTC",
   "stale": false,
   "totals": {
-    "visitors": 826,
-    "pageviews": 838,
-    "sessions": 830,
-    "views24h": 21
+    "visitors": 820,
+    "pageviews": 832,
+    "sessions": 824,
+    "views24h": 9
   },
   "today": {
-    "date": "2026-12-08",
-    "visitors": 6,
-    "views": 6,
-    "sessions": 6,
+    "date": "2026-12-09",
+    "visitors": 1,
+    "views": 1,
+    "sessions": 1,
     "pages": [
       [
-        "/categories/electronics.html",
-        1
-      ],
-      [
-        "/categories/health-beauty.html",
-        1
-      ],
-      [
-        "/codes/",
-        1
-      ],
-      [
-        "/deals/lego-star-wars-jango-fett-s-starship-75433-free-c-c.html",
-        1
-      ],
-      [
-        "/deals/sharp-2t-c40he3245kb-40-inch-smart-tv-hd-tivo-qled-quantum-d.html",
+        "/deals/baylis-harding-strawberry-unicorn-candy-beauty-bag-gift-hand.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        6
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        3,
+        1,
         "SG"
-      ],
-      [
-        "United States",
-        3,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      803
+      797
     ],
     [
       "Google",
@@ -83,12 +62,12 @@
   "countries": [
     [
       "Singapore",
-      656,
+      658,
       "SG"
     ],
     [
       "United States",
-      62,
+      55,
       "US"
     ],
     [
@@ -120,7 +99,7 @@
   "pages": [
     [
       "/",
-      61
+      57
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -143,16 +122,15 @@
       8
     ],
     [
-      "/guides/",
-      8
-    ],
-    [
       "/categories/electronics.html",
       7
+    ],
+    [
+      "/guides/",
+      6
     ]
   ],
   "daily": [
-    9,
     8,
     13,
     9,
@@ -180,6 +158,7 @@
     98,
     24,
     15,
-    6
+    8,
+    1
   ]
 }
