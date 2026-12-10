@@ -1,51 +1,55 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-09 20:37 UTC",
+  "updated": "2026-12-10 10:18 UTC",
   "stale": false,
   "totals": {
-    "visitors": 821,
-    "pageviews": 833,
-    "sessions": 825,
-    "views24h": 10
+    "visitors": 818,
+    "pageviews": 830,
+    "sessions": 822,
+    "views24h": 7
   },
   "today": {
-    "date": "2026-12-09",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "date": "2026-12-10",
+    "visitors": 4,
+    "views": 4,
+    "sessions": 4,
     "pages": [
       [
-        "/categories/home-living.html",
+        "/",
+        2
+      ],
+      [
+        "/categories/fashion-accessories.html",
         1
       ],
       [
-        "/deals/baylis-harding-strawberry-unicorn-candy-beauty-bag-gift-hand.html",
+        "/deals/krupnik-pistachio-liqueur-sweet-and-nutty-polish-creamy-vodk.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        4
       ]
     ],
     "countries": [
       [
+        "United States",
+        3,
+        "US"
+      ],
+      [
         "Singapore",
         1,
         "SG"
-      ],
-      [
-        "United States",
-        1,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      798
+      795
     ],
     [
       "Google",
@@ -71,17 +75,17 @@
   "countries": [
     [
       "Singapore",
-      658,
+      652,
       "SG"
     ],
     [
       "United States",
-      56,
+      59,
       "US"
     ],
     [
       "China",
-      27,
+      26,
       "CN"
     ],
     [
@@ -90,14 +94,14 @@
       "GB"
     ],
     [
+      "Japan",
+      7,
+      "JP"
+    ],
+    [
       "Hong Kong",
       6,
       "HK"
-    ],
-    [
-      "Japan",
-      6,
-      "JP"
     ],
     [
       "Vietnam",
@@ -108,7 +112,7 @@
   "pages": [
     [
       "/",
-      57
+      59
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -140,7 +144,6 @@
     ]
   ],
   "daily": [
-    8,
     13,
     9,
     9,
@@ -168,6 +171,7 @@
     24,
     15,
     8,
-    2
+    3,
+    4
   ]
 }
