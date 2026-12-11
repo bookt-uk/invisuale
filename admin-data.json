@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-11 05:45 UTC",
+  "updated": "2026-12-11 23:15 UTC",
   "stale": false,
   "totals": {
-    "visitors": 822,
-    "pageviews": 829,
-    "sessions": 826,
-    "views24h": 16
+    "visitors": 823,
+    "pageviews": 830,
+    "sessions": 827,
+    "views24h": 17
   },
   "today": {
     "date": "2026-12-11",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 3,
+    "views": 3,
+    "sessions": 3,
     "pages": [
       [
         "/categories/family-kids.html",
@@ -21,31 +21,35 @@
       [
         "/deals/amd-ryzen-7-9800x3d-cpu-processor-215-62-with-paypal-8c-sock.html",
         1
+      ],
+      [
+        "/deals/magcubic-hy300-pro-android-14-mini-projector-w-code-magcubic.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        3
       ]
     ],
     "countries": [
       [
+        "Singapore",
+        2,
+        "SG"
+      ],
+      [
         "Japan",
         1,
         "JP"
-      ],
-      [
-        "Singapore",
-        1,
-        "SG"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      798
+      799
     ],
     [
       "Google",
@@ -71,7 +75,7 @@
   "countries": [
     [
       "Singapore",
-      647,
+      648,
       "SG"
     ],
     [
@@ -168,6 +172,6 @@
     8,
     3,
     14,
-    2
+    3
   ]
 }
