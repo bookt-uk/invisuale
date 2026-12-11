@@ -1,43 +1,39 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-10 10:18 UTC",
+  "updated": "2026-12-11 05:45 UTC",
   "stale": false,
   "totals": {
-    "visitors": 818,
-    "pageviews": 830,
-    "sessions": 822,
-    "views24h": 7
+    "visitors": 822,
+    "pageviews": 829,
+    "sessions": 826,
+    "views24h": 16
   },
   "today": {
-    "date": "2026-12-10",
-    "visitors": 4,
-    "views": 4,
-    "sessions": 4,
+    "date": "2026-12-11",
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
     "pages": [
       [
-        "/",
-        2
-      ],
-      [
-        "/categories/fashion-accessories.html",
+        "/categories/family-kids.html",
         1
       ],
       [
-        "/deals/krupnik-pistachio-liqueur-sweet-and-nutty-polish-creamy-vodk.html",
+        "/deals/amd-ryzen-7-9800x3d-cpu-processor-215-62-with-paypal-8c-sock.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        4
+        2
       ]
     ],
     "countries": [
       [
-        "United States",
-        3,
-        "US"
+        "Japan",
+        1,
+        "JP"
       ],
       [
         "Singapore",
@@ -49,7 +45,7 @@
   "sources": [
     [
       "Direct",
-      795
+      798
     ],
     [
       "Google",
@@ -61,7 +57,7 @@
     ],
     [
       "google.com",
-      1
+      2
     ],
     [
       "serpcraft.online",
@@ -75,12 +71,12 @@
   "countries": [
     [
       "Singapore",
-      652,
+      647,
       "SG"
     ],
     [
       "United States",
-      59,
+      63,
       "US"
     ],
     [
@@ -90,12 +86,12 @@
     ],
     [
       "United Kingdom",
-      20,
+      21,
       "GB"
     ],
     [
       "Japan",
-      7,
+      9,
       "JP"
     ],
     [
@@ -112,22 +108,18 @@
   "pages": [
     [
       "/",
-      59
+      58
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       16
     ],
     [
-      "/black-friday/",
-      9
-    ],
-    [
       "/brands/",
       9
     ],
     [
-      "/brands/mychway.html",
+      "/black-friday/",
       8
     ],
     [
@@ -135,16 +127,19 @@
       8
     ],
     [
+      "/brands/mychway.html",
+      7
+    ],
+    [
       "/categories/electronics.html",
       7
     ],
     [
       "/guides/",
-      6
+      7
     ]
   ],
   "daily": [
-    13,
     9,
     9,
     14,
@@ -172,6 +167,7 @@
     15,
     8,
     3,
-    4
+    14,
+    2
   ]
 }
