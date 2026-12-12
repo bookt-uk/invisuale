@@ -1,55 +1,59 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-11 23:15 UTC",
+  "updated": "2026-12-12 14:39 UTC",
   "stale": false,
   "totals": {
-    "visitors": 823,
-    "pageviews": 830,
-    "sessions": 827,
-    "views24h": 17
+    "visitors": 864,
+    "pageviews": 871,
+    "sessions": 868,
+    "views24h": 53
   },
   "today": {
-    "date": "2026-12-11",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
+    "date": "2026-12-12",
+    "visitors": 5,
+    "views": 5,
+    "sessions": 5,
     "pages": [
       [
-        "/categories/family-kids.html",
+        "/codes/morish-snacks.html",
+        2
+      ],
+      [
+        "/",
         1
       ],
       [
-        "/deals/amd-ryzen-7-9800x3d-cpu-processor-215-62-with-paypal-8c-sock.html",
+        "/black-friday/broadband-phones.html",
         1
       ],
       [
-        "/deals/magcubic-hy300-pro-android-14-mini-projector-w-code-magcubic.html",
+        "/codes/buy-me-once.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        3
+        5
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        4,
         "SG"
       ],
       [
-        "Japan",
+        "United States",
         1,
-        "JP"
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      799
+      840
     ],
     [
       "Google",
@@ -75,12 +79,12 @@
   "countries": [
     [
       "Singapore",
-      648,
+      694,
       "SG"
     ],
     [
       "United States",
-      63,
+      60,
       "US"
     ],
     [
@@ -99,31 +103,35 @@
       "JP"
     ],
     [
-      "Hong Kong",
-      6,
-      "HK"
-    ],
-    [
       "Vietnam",
       6,
       "VN"
+    ],
+    [
+      "Hong Kong",
+      5,
+      "HK"
     ]
   ],
   "pages": [
     [
       "/",
-      58
+      55
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       16
     ],
     [
-      "/brands/",
-      9
+      "/black-friday/",
+      8
     ],
     [
-      "/black-friday/",
+      "/brands/",
+      8
+    ],
+    [
+      "/categories/electronics.html",
       8
     ],
     [
@@ -135,16 +143,11 @@
       7
     ],
     [
-      "/categories/electronics.html",
-      7
-    ],
-    [
       "/guides/",
       7
     ]
   ],
   "daily": [
-    9,
     9,
     14,
     13,
@@ -172,6 +175,7 @@
     8,
     3,
     14,
-    3
+    48,
+    5
   ]
 }
