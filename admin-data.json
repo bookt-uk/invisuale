@@ -1,43 +1,60 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-13 06:21 UTC",
+  "updated": "2026-12-13 23:42 UTC",
   "stale": false,
   "totals": {
-    "visitors": 900,
-    "pageviews": 907,
-    "sessions": 903,
-    "views24h": 50
+    "visitors": 974,
+    "pageviews": 980,
+    "sessions": 979,
+    "views24h": 123
   },
   "today": {
     "date": "2026-12-13",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
+    "visitors": 77,
+    "views": 76,
+    "sessions": 77,
     "pages": [
       [
         "/",
-        1
-      ],
-      [
-        "/codes/game-over.html",
-        1
+        2
       ],
       [
         "/codes/ttfone.html",
-        1
+        2
+      ],
+      [
+        "/deals/bosch-professional-gdr-18v-215-cordless-brushless-impact-dri.html",
+        2
+      ],
+      [
+        "/deals/cuisinart-hb500u-power-blend-immersion-hand-blender-in-silve.html",
+        2
+      ],
+      [
+        "/deals/homcom-single-chair-bed-click-clack-convertible-bed-settee-g.html",
+        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        3
+        76
+      ],
+      [
+        "(not set)",
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        74,
         "SG"
+      ],
+      [
+        "China",
+        2,
+        "CN"
       ],
       [
         "United States",
@@ -49,7 +66,7 @@
   "sources": [
     [
       "Direct",
-      876
+      949
     ],
     [
       "Google",
@@ -64,6 +81,10 @@
       2
     ],
     [
+      "(not set)",
+      1
+    ],
+    [
       "serpcraft.online",
       1
     ],
@@ -75,7 +96,7 @@
   "countries": [
     [
       "Singapore",
-      733,
+      805,
       "SG"
     ],
     [
@@ -85,7 +106,7 @@
     ],
     [
       "China",
-      25,
+      27,
       "CN"
     ],
     [
@@ -99,20 +120,20 @@
       "JP"
     ],
     [
+      "(not set)",
+      5,
+      "(not set)"
+    ],
+    [
       "Hong Kong",
       5,
       "HK"
-    ],
-    [
-      "South Korea",
-      5,
-      "KR"
     ]
   ],
   "pages": [
     [
       "/",
-      57
+      58
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -172,6 +193,6 @@
     14,
     48,
     47,
-    3
+    76
   ]
 }
