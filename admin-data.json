@@ -1,46 +1,42 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-12 14:39 UTC",
+  "updated": "2026-12-13 06:21 UTC",
   "stale": false,
   "totals": {
-    "visitors": 864,
-    "pageviews": 871,
-    "sessions": 868,
-    "views24h": 53
+    "visitors": 900,
+    "pageviews": 907,
+    "sessions": 903,
+    "views24h": 50
   },
   "today": {
-    "date": "2026-12-12",
-    "visitors": 5,
-    "views": 5,
-    "sessions": 5,
+    "date": "2026-12-13",
+    "visitors": 3,
+    "views": 3,
+    "sessions": 3,
     "pages": [
-      [
-        "/codes/morish-snacks.html",
-        2
-      ],
       [
         "/",
         1
       ],
       [
-        "/black-friday/broadband-phones.html",
+        "/codes/game-over.html",
         1
       ],
       [
-        "/codes/buy-me-once.html",
+        "/codes/ttfone.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        5
+        3
       ]
     ],
     "countries": [
       [
         "Singapore",
-        4,
+        2,
         "SG"
       ],
       [
@@ -53,7 +49,7 @@
   "sources": [
     [
       "Direct",
-      840
+      876
     ],
     [
       "Google",
@@ -79,17 +75,17 @@
   "countries": [
     [
       "Singapore",
-      694,
+      733,
       "SG"
     ],
     [
       "United States",
-      60,
+      59,
       "US"
     ],
     [
       "China",
-      26,
+      25,
       "CN"
     ],
     [
@@ -103,20 +99,20 @@
       "JP"
     ],
     [
-      "Vietnam",
-      6,
-      "VN"
-    ],
-    [
       "Hong Kong",
       5,
       "HK"
+    ],
+    [
+      "South Korea",
+      5,
+      "KR"
     ]
   ],
   "pages": [
     [
       "/",
-      55
+      57
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -148,7 +144,6 @@
     ]
   ],
   "daily": [
-    9,
     14,
     13,
     18,
@@ -176,6 +171,7 @@
     3,
     14,
     48,
-    5
+    47,
+    3
   ]
 }
