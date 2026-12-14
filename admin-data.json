@@ -1,60 +1,51 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-13 23:42 UTC",
+  "updated": "2026-12-14 13:51 UTC",
   "stale": false,
   "totals": {
-    "visitors": 974,
-    "pageviews": 980,
-    "sessions": 979,
-    "views24h": 123
+    "visitors": 967,
+    "pageviews": 973,
+    "sessions": 971,
+    "views24h": 83
   },
   "today": {
-    "date": "2026-12-13",
-    "visitors": 77,
-    "views": 76,
-    "sessions": 77,
+    "date": "2026-12-14",
+    "visitors": 6,
+    "views": 6,
+    "sessions": 6,
     "pages": [
       [
         "/",
-        2
+        1
       ],
       [
-        "/codes/ttfone.html",
-        2
+        "/black-friday/mychway.html",
+        1
       ],
       [
-        "/deals/bosch-professional-gdr-18v-215-cordless-brushless-impact-dri.html",
-        2
+        "/codes/compare-parking-prices-uk.html",
+        1
       ],
       [
-        "/deals/cuisinart-hb500u-power-blend-immersion-hand-blender-in-silve.html",
-        2
+        "/codes/suttons.html",
+        1
       ],
       [
-        "/deals/homcom-single-chair-bed-click-clack-convertible-bed-settee-g.html",
-        2
+        "/deals/nivea-repair-care-advanced-repair-body-cream-400ml-4-95-4-67.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        76
-      ],
-      [
-        "(not set)",
-        1
+        6
       ]
     ],
     "countries": [
       [
         "Singapore",
-        74,
+        5,
         "SG"
-      ],
-      [
-        "China",
-        2,
-        "CN"
       ],
       [
         "United States",
@@ -66,11 +57,11 @@
   "sources": [
     [
       "Direct",
-      949
+      943
     ],
     [
       "Google",
-      17
+      16
     ],
     [
       "bizidex",
@@ -96,12 +87,12 @@
   "countries": [
     [
       "Singapore",
-      805,
+      806,
       "SG"
     ],
     [
       "United States",
-      59,
+      58,
       "US"
     ],
     [
@@ -111,7 +102,7 @@
     ],
     [
       "United Kingdom",
-      21,
+      20,
       "GB"
     ],
     [
@@ -120,20 +111,20 @@
       "JP"
     ],
     [
-      "(not set)",
-      5,
-      "(not set)"
-    ],
-    [
       "Hong Kong",
       5,
       "HK"
+    ],
+    [
+      "(not set)",
+      4,
+      "(not set)"
     ]
   ],
   "pages": [
     [
       "/",
-      58
+      57
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -144,19 +135,19 @@
       8
     ],
     [
-      "/brands/",
-      8
-    ],
-    [
       "/categories/electronics.html",
       8
     ],
     [
-      "/codes/",
-      8
+      "/brands/",
+      7
     ],
     [
       "/brands/mychway.html",
+      7
+    ],
+    [
+      "/codes/",
       7
     ],
     [
@@ -165,7 +156,6 @@
     ]
   ],
   "daily": [
-    14,
     13,
     18,
     6,
@@ -193,6 +183,7 @@
     14,
     48,
     47,
-    76
+    77,
+    6
   ]
 }
