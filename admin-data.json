@@ -1,37 +1,37 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-14 13:51 UTC",
+  "updated": "2026-12-15 11:20 UTC",
   "stale": false,
   "totals": {
-    "visitors": 967,
-    "pageviews": 973,
-    "sessions": 971,
-    "views24h": 83
+    "visitors": 965,
+    "pageviews": 971,
+    "sessions": 969,
+    "views24h": 17
   },
   "today": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "visitors": 6,
     "views": 6,
     "sessions": 6,
     "pages": [
       [
-        "/",
+        "/categories/garden-do-it-yourself.html",
         1
       ],
       [
-        "/black-friday/mychway.html",
+        "/codes/",
         1
       ],
       [
-        "/codes/compare-parking-prices-uk.html",
+        "/deals/amazon-basics-cordless-screwdriver-3-6v-rechargeable-300-rpm.html",
         1
       ],
       [
-        "/codes/suttons.html",
+        "/deals/notino-discovery-boxes-skincare-from-2-50-fragrance-6-extra.html",
         1
       ],
       [
-        "/deals/nivea-repair-care-advanced-repair-body-cream-400ml-4-95-4-67.html",
+        "/deals/spusu-8gb-data-unlimited-min-text-eu-switzerland-roaming-mon.html",
         1
       ]
     ],
@@ -44,12 +44,12 @@
     "countries": [
       [
         "Singapore",
-        5,
+        4,
         "SG"
       ],
       [
         "United States",
-        1,
+        2,
         "US"
       ]
     ]
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      943
+      941
     ],
     [
       "Google",
@@ -87,7 +87,7 @@
   "countries": [
     [
       "Singapore",
-      806,
+      812,
       "SG"
     ],
     [
@@ -97,7 +97,7 @@
     ],
     [
       "China",
-      27,
+      21,
       "CN"
     ],
     [
@@ -111,20 +111,20 @@
       "JP"
     ],
     [
-      "Hong Kong",
-      5,
-      "HK"
-    ],
-    [
       "(not set)",
       4,
       "(not set)"
+    ],
+    [
+      "Brazil",
+      4,
+      "BR"
     ]
   ],
   "pages": [
     [
       "/",
-      57
+      55
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -135,15 +135,11 @@
       8
     ],
     [
-      "/categories/electronics.html",
-      8
-    ],
-    [
-      "/brands/",
+      "/brands/mychway.html",
       7
     ],
     [
-      "/brands/mychway.html",
+      "/categories/electronics.html",
       7
     ],
     [
@@ -151,12 +147,15 @@
       7
     ],
     [
+      "/brands/",
+      6
+    ],
+    [
       "/guides/",
-      7
+      6
     ]
   ],
   "daily": [
-    13,
     18,
     6,
     5,
@@ -184,6 +183,7 @@
     48,
     47,
     77,
+    11,
     6
   ]
 }
