@@ -1,46 +1,68 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-16 05:51 UTC",
+  "updated": "2026-12-16 17:01 UTC",
   "stale": false,
   "totals": {
-    "visitors": 962,
-    "pageviews": 968,
-    "sessions": 967,
-    "views24h": 21
+    "visitors": 968,
+    "pageviews": 975,
+    "sessions": 973,
+    "views24h": 28
   },
   "today": {
     "date": "2026-12-16",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 8,
+    "views": 9,
+    "sessions": 8,
     "pages": [
+      [
+        "/",
+        1
+      ],
+      [
+        "/codes/bunches-co-uk.html",
+        1
+      ],
       [
         "/codes/compare-parking-prices-uk.html",
         1
       ],
       [
-        "/deals/joie-couri-stroller-coal-with-code.html",
+        "/deals/2-asian-options-adventure-5-flights-london-hong-kong-phuket.html",
+        1
+      ],
+      [
+        "/deals/fender-blues-deluxe-harmonica-3-pack-set-keys-c-g-a-with-cas.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        8
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        7,
         "SG"
+      ],
+      [
+        "Canada",
+        1,
+        "CA"
+      ],
+      [
+        "France",
+        1,
+        "FR"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      939
+      945
     ],
     [
       "Google",
@@ -66,7 +88,7 @@
   "countries": [
     [
       "Singapore",
-      805,
+      810,
       "SG"
     ],
     [
@@ -103,7 +125,7 @@
   "pages": [
     [
       "/",
-      54
+      55
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -163,6 +185,6 @@
     77,
     11,
     19,
-    2
+    9
   ]
 }
