@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-16 17:01 UTC",
+  "updated": "2026-12-16 23:57 UTC",
   "stale": false,
   "totals": {
-    "visitors": 968,
-    "pageviews": 975,
-    "sessions": 973,
-    "views24h": 28
+    "visitors": 970,
+    "pageviews": 977,
+    "sessions": 975,
+    "views24h": 30
   },
   "today": {
     "date": "2026-12-16",
-    "visitors": 8,
-    "views": 9,
-    "sessions": 8,
+    "visitors": 10,
+    "views": 11,
+    "sessions": 10,
     "pages": [
       [
         "/",
@@ -31,20 +31,20 @@
         1
       ],
       [
-        "/deals/fender-blues-deluxe-harmonica-3-pack-set-keys-c-g-a-with-cas.html",
+        "/deals/2x-cusu-ram-ddr4-8gb-memory-3200mhz-with-code-sold-by-cusu-o.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        8
+        10
       ]
     ],
     "countries": [
       [
         "Singapore",
-        7,
+        8,
         "SG"
       ],
       [
@@ -56,13 +56,18 @@
         "France",
         1,
         "FR"
+      ],
+      [
+        "United States",
+        1,
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      945
+      947
     ],
     [
       "Google",
@@ -88,12 +93,12 @@
   "countries": [
     [
       "Singapore",
-      810,
+      811,
       "SG"
     ],
     [
       "United States",
-      60,
+      61,
       "US"
     ],
     [
@@ -185,6 +190,6 @@
     77,
     11,
     19,
-    9
+    11
   ]
 }
