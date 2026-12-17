@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-17 12:50 UTC",
+  "updated": "2026-12-17 18:56 UTC",
   "stale": false,
   "totals": {
-    "visitors": 967,
-    "pageviews": 974,
-    "sessions": 972,
-    "views24h": 14
+    "visitors": 969,
+    "pageviews": 976,
+    "sessions": 974,
+    "views24h": 16
   },
   "today": {
     "date": "2026-12-17",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
+    "visitors": 5,
+    "views": 5,
+    "sessions": 5,
     "pages": [
+      [
+        "/brands/",
+        1
+      ],
       [
         "/categories/car-motorcycle.html",
         1
@@ -25,23 +29,27 @@
       [
         "/deals/2x-solgar-zinc-picolinate-22-mg-high-absorption-supplement-2.html",
         1
+      ],
+      [
+        "/deals/4-x-fitted-michelin-crossclimate-3-sport-225-40-r18-92y-xl-t.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        3
+        5
       ]
     ],
     "countries": [
       [
         "United States",
-        2,
+        3,
         "US"
       ],
       [
         "Singapore",
-        1,
+        2,
         "SG"
       ]
     ]
@@ -49,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      947
+      949
     ],
     [
       "Google",
@@ -75,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      810,
+      811,
       "SG"
     ],
     [
       "United States",
-      62,
+      63,
       "US"
     ],
     [
@@ -131,16 +139,16 @@
       7
     ],
     [
+      "/brands/",
+      7
+    ],
+    [
       "/brands/mychway.html",
       7
     ],
     [
       "/codes/",
       7
-    ],
-    [
-      "/brands/",
-      6
     ]
   ],
   "daily": [
@@ -172,6 +180,6 @@
     11,
     19,
     11,
-    3
+    5
   ]
 }
