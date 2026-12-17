@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-17 05:38 UTC",
+  "updated": "2026-12-17 12:50 UTC",
   "stale": false,
   "totals": {
-    "visitors": 965,
-    "pageviews": 972,
-    "sessions": 970,
-    "views24h": 12
+    "visitors": 967,
+    "pageviews": 974,
+    "sessions": 972,
+    "views24h": 14
   },
   "today": {
     "date": "2026-12-17",
-    "visitors": 1,
-    "views": 1,
-    "sessions": 1,
+    "visitors": 3,
+    "views": 3,
+    "sessions": 3,
     "pages": [
+      [
+        "/categories/car-motorcycle.html",
+        1
+      ],
       [
         "/categories/electronics.html",
         1
@@ -26,26 +30,26 @@
     "sources": [
       [
         "Direct",
-        2
+        3
       ]
     ],
     "countries": [
       [
+        "United States",
+        2,
+        "US"
+      ],
+      [
         "Singapore",
         1,
         "SG"
-      ],
-      [
-        "United States",
-        1,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      945
+      947
     ],
     [
       "Google",
@@ -76,7 +80,7 @@
     ],
     [
       "United States",
-      61,
+      62,
       "US"
     ],
     [
@@ -168,6 +172,6 @@
     11,
     19,
     11,
-    1
+    3
   ]
 }
