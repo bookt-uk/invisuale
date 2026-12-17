@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-17 18:56 UTC",
+  "updated": "2026-12-17 23:31 UTC",
   "stale": false,
   "totals": {
-    "visitors": 969,
-    "pageviews": 976,
-    "sessions": 974,
-    "views24h": 16
+    "visitors": 972,
+    "pageviews": 979,
+    "sessions": 977,
+    "views24h": 19
   },
   "today": {
     "date": "2026-12-17",
-    "visitors": 5,
-    "views": 5,
-    "sessions": 5,
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
     "pages": [
+      [
+        "/",
+        1
+      ],
       [
         "/brands/",
         1
@@ -27,37 +31,47 @@
         1
       ],
       [
-        "/deals/2x-solgar-zinc-picolinate-22-mg-high-absorption-supplement-2.html",
-        1
-      ],
-      [
-        "/deals/4-x-fitted-michelin-crossclimate-3-sport-225-40-r18-92y-xl-t.html",
+        "/categories/family-kids.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        5
+        7
+      ],
+      [
+        "serpcraft.online",
+        1
       ]
     ],
     "countries": [
+      [
+        "Singapore",
+        3,
+        "SG"
+      ],
       [
         "United States",
         3,
         "US"
       ],
       [
-        "Singapore",
-        2,
-        "SG"
+        "China",
+        1,
+        "CN"
+      ],
+      [
+        "Germany",
+        1,
+        "DE"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      949
+      951
     ],
     [
       "Google",
@@ -72,18 +86,18 @@
       2
     ],
     [
-      "(not set)",
-      1
+      "serpcraft.online",
+      2
     ],
     [
-      "serpcraft.online",
+      "(not set)",
       1
     ]
   ],
   "countries": [
     [
       "Singapore",
-      811,
+      812,
       "SG"
     ],
     [
@@ -93,7 +107,7 @@
     ],
     [
       "China",
-      25,
+      26,
       "CN"
     ],
     [
@@ -120,7 +134,7 @@
   "pages": [
     [
       "/",
-      55
+      56
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -180,6 +194,6 @@
     11,
     19,
     11,
-    5
+    8
   ]
 }
