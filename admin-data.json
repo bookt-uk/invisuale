@@ -1,61 +1,39 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-16 23:57 UTC",
+  "updated": "2026-12-17 05:38 UTC",
   "stale": false,
   "totals": {
-    "visitors": 970,
-    "pageviews": 977,
-    "sessions": 975,
-    "views24h": 30
+    "visitors": 965,
+    "pageviews": 972,
+    "sessions": 970,
+    "views24h": 12
   },
   "today": {
-    "date": "2026-12-16",
-    "visitors": 10,
-    "views": 11,
-    "sessions": 10,
+    "date": "2026-12-17",
+    "visitors": 1,
+    "views": 1,
+    "sessions": 1,
     "pages": [
       [
-        "/",
+        "/categories/electronics.html",
         1
       ],
       [
-        "/codes/bunches-co-uk.html",
-        1
-      ],
-      [
-        "/codes/compare-parking-prices-uk.html",
-        1
-      ],
-      [
-        "/deals/2-asian-options-adventure-5-flights-london-hong-kong-phuket.html",
-        1
-      ],
-      [
-        "/deals/2x-cusu-ram-ddr4-8gb-memory-3200mhz-with-code-sold-by-cusu-o.html",
+        "/deals/2x-solgar-zinc-picolinate-22-mg-high-absorption-supplement-2.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        10
+        2
       ]
     ],
     "countries": [
       [
         "Singapore",
-        8,
+        1,
         "SG"
-      ],
-      [
-        "Canada",
-        1,
-        "CA"
-      ],
-      [
-        "France",
-        1,
-        "FR"
       ],
       [
         "United States",
@@ -67,11 +45,11 @@
   "sources": [
     [
       "Direct",
-      947
+      945
     ],
     [
       "Google",
-      16
+      13
     ],
     [
       "bizidex",
@@ -93,7 +71,7 @@
   "countries": [
     [
       "Singapore",
-      811,
+      810,
       "SG"
     ],
     [
@@ -108,7 +86,7 @@
     ],
     [
       "United Kingdom",
-      19,
+      17,
       "GB"
     ],
     [
@@ -134,11 +112,11 @@
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      16
+      15
     ],
     [
       "/categories/electronics.html",
-      8
+      9
     ],
     [
       "/guides/",
@@ -162,7 +140,6 @@
     ]
   ],
   "daily": [
-    6,
     5,
     10,
     15,
@@ -190,6 +167,7 @@
     77,
     11,
     19,
-    11
+    11,
+    1
   ]
 }
