@@ -1,81 +1,67 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-17 23:31 UTC",
+  "updated": "2026-12-18 05:04 UTC",
   "stale": false,
   "totals": {
-    "visitors": 972,
-    "pageviews": 979,
-    "sessions": 977,
-    "views24h": 19
+    "visitors": 1011,
+    "pageviews": 1018,
+    "sessions": 1016,
+    "views24h": 52
   },
   "today": {
-    "date": "2026-12-17",
-    "visitors": 8,
-    "views": 8,
-    "sessions": 8,
+    "date": "2026-12-18",
+    "visitors": 44,
+    "views": 44,
+    "sessions": 44,
     "pages": [
       [
         "/",
-        1
+        2
       ],
       [
-        "/brands/",
-        1
+        "/deals/asics-metaspeed-edge-tokyo-running-shoes-metaspeed-sky-also.html",
+        2
       ],
       [
-        "/categories/car-motorcycle.html",
-        1
+        "/deals/country-life-spreadable-400g-in-store-birchwood.html",
+        2
       ],
       [
-        "/categories/electronics.html",
-        1
+        "/deals/elac-debut-f5-2-floorstanding-140w-speakers-pair-black-ash-6.html",
+        2
       ],
       [
-        "/categories/family-kids.html",
-        1
+        "/deals/eneloop-pro-rechargeable-aa-batteries-4-pack-2500-mah-nimh.html",
+        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        7
-      ],
-      [
-        "serpcraft.online",
-        1
+        44
       ]
     ],
     "countries": [
       [
         "Singapore",
-        3,
+        40,
         "SG"
       ],
       [
         "United States",
-        3,
+        4,
         "US"
-      ],
-      [
-        "China",
-        1,
-        "CN"
-      ],
-      [
-        "Germany",
-        1,
-        "DE"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      951
+      991
     ],
     [
       "Google",
-      13
+      12
     ],
     [
       "bizidex",
@@ -97,22 +83,22 @@
   "countries": [
     [
       "Singapore",
-      812,
+      849,
       "SG"
     ],
     [
       "United States",
-      63,
+      67,
       "US"
     ],
     [
       "China",
-      26,
+      25,
       "CN"
     ],
     [
       "United Kingdom",
-      17,
+      16,
       "GB"
     ],
     [
@@ -134,7 +120,7 @@
   "pages": [
     [
       "/",
-      56
+      58
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -166,7 +152,6 @@
     ]
   ],
   "daily": [
-    5,
     10,
     15,
     12,
@@ -194,6 +179,7 @@
     11,
     19,
     11,
-    8
+    8,
+    44
   ]
 }
