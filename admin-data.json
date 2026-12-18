@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-18 12:30 UTC",
+  "updated": "2026-12-18 18:46 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1012,
-    "pageviews": 1020,
-    "sessions": 1019,
-    "views24h": 54
+    "visitors": 1014,
+    "pageviews": 1022,
+    "sessions": 1021,
+    "views24h": 56
   },
   "today": {
     "date": "2026-12-18",
-    "visitors": 46,
-    "views": 46,
-    "sessions": 47,
+    "visitors": 48,
+    "views": 48,
+    "sessions": 49,
     "pages": [
       [
         "/",
@@ -38,7 +38,7 @@
     "sources": [
       [
         "Direct",
-        46
+        48
       ],
       [
         "(not set)",
@@ -57,6 +57,11 @@
         "US"
       ],
       [
+        "Hong Kong",
+        2,
+        "HK"
+      ],
+      [
         "China",
         1,
         "CN"
@@ -66,7 +71,7 @@
   "sources": [
     [
       "Direct",
-      992
+      994
     ],
     [
       "Google",
@@ -116,14 +121,14 @@
       "JP"
     ],
     [
+      "Hong Kong",
+      6,
+      "HK"
+    ],
+    [
       "(not set)",
       5,
       "(not set)"
-    ],
-    [
-      "Brazil",
-      4,
-      "BR"
     ]
   ],
   "pages": [
@@ -189,6 +194,6 @@
     19,
     11,
     8,
-    46
+    48
   ]
 }
