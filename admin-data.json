@@ -1,22 +1,22 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-18 05:04 UTC",
+  "updated": "2026-12-18 12:30 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1011,
-    "pageviews": 1018,
-    "sessions": 1016,
-    "views24h": 52
+    "visitors": 1012,
+    "pageviews": 1020,
+    "sessions": 1019,
+    "views24h": 54
   },
   "today": {
     "date": "2026-12-18",
-    "visitors": 44,
-    "views": 44,
-    "sessions": 44,
+    "visitors": 46,
+    "views": 46,
+    "sessions": 47,
     "pages": [
       [
         "/",
-        2
+        3
       ],
       [
         "/deals/asics-metaspeed-edge-tokyo-running-shoes-metaspeed-sky-also.html",
@@ -38,26 +38,35 @@
     "sources": [
       [
         "Direct",
-        44
+        46
+      ],
+      [
+        "(not set)",
+        1
       ]
     ],
     "countries": [
       [
         "Singapore",
-        40,
+        41,
         "SG"
       ],
       [
         "United States",
         4,
         "US"
+      ],
+      [
+        "China",
+        1,
+        "CN"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      991
+      992
     ],
     [
       "Google",
@@ -68,22 +77,22 @@
       3
     ],
     [
+      "(not set)",
+      2
+    ],
+    [
       "google.com",
       2
     ],
     [
       "serpcraft.online",
       2
-    ],
-    [
-      "(not set)",
-      1
     ]
   ],
   "countries": [
     [
       "Singapore",
-      849,
+      850,
       "SG"
     ],
     [
@@ -120,7 +129,7 @@
   "pages": [
     [
       "/",
-      58
+      59
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -180,6 +189,6 @@
     19,
     11,
     8,
-    44
+    46
   ]
 }
