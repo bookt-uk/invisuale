@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-19 16:55 UTC",
+  "updated": "2026-12-19 21:09 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1008,
-    "pageviews": 1016,
-    "sessions": 1014,
-    "views24h": 52
+    "visitors": 1016,
+    "pageviews": 1024,
+    "sessions": 1022,
+    "views24h": 60
   },
   "today": {
     "date": "2026-12-19",
-    "visitors": 4,
-    "views": 4,
-    "sessions": 4,
+    "visitors": 12,
+    "views": 12,
+    "sessions": 12,
     "pages": [
+      [
+        "/deals/alien-isolation-the-complete-collection-nintendo-switch-game.html",
+        2
+      ],
       [
         "/deals/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2.html",
         2
@@ -21,26 +25,44 @@
       [
         "/deals/hotel-chocolat-espresso-martini-chocolate-velvetised-cream-l.html",
         2
+      ],
+      [
+        "/categories/electronics.html",
+        1
+      ],
+      [
+        "/categories/health-beauty.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        4
+        12
       ]
     ],
     "countries": [
       [
         "Singapore",
-        4,
+        9,
         "SG"
+      ],
+      [
+        "United States",
+        2,
+        "US"
+      ],
+      [
+        "Hong Kong",
+        1,
+        "HK"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      989
+      997
     ],
     [
       "Google",
@@ -66,12 +88,12 @@
   "countries": [
     [
       "Singapore",
-      854,
+      859,
       "SG"
     ],
     [
       "United States",
-      65,
+      67,
       "US"
     ],
     [
@@ -91,7 +113,7 @@
     ],
     [
       "Hong Kong",
-      6,
+      7,
       "HK"
     ],
     [
@@ -111,10 +133,14 @@
     ],
     [
       "/categories/electronics.html",
-      8
+      9
     ],
     [
       "/brands/mychway.html",
+      7
+    ],
+    [
+      "/codes/",
       7
     ],
     [
@@ -127,10 +153,6 @@
     ],
     [
       "/brands/",
-      6
-    ],
-    [
-      "/codes/",
       6
     ]
   ],
@@ -163,6 +185,6 @@
     11,
     8,
     48,
-    4
+    12
   ]
 }
