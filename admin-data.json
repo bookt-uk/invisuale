@@ -1,81 +1,30 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-18 23:34 UTC",
+  "updated": "2026-12-19 04:55 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1014,
-    "pageviews": 1022,
-    "sessions": 1021,
-    "views24h": 56
+    "visitors": 1004,
+    "pageviews": 1012,
+    "sessions": 1011,
+    "views24h": 48
   },
   "today": {
-    "date": "2026-12-18",
-    "visitors": 48,
-    "views": 48,
-    "sessions": 49,
-    "pages": [
-      [
-        "/",
-        3
-      ],
-      [
-        "/deals/asics-metaspeed-edge-tokyo-running-shoes-metaspeed-sky-also.html",
-        2
-      ],
-      [
-        "/deals/country-life-spreadable-400g-in-store-birchwood.html",
-        2
-      ],
-      [
-        "/deals/elac-debut-f5-2-floorstanding-140w-speakers-pair-black-ash-6.html",
-        2
-      ],
-      [
-        "/deals/eneloop-pro-rechargeable-aa-batteries-4-pack-2500-mah-nimh.html",
-        2
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        48
-      ],
-      [
-        "(not set)",
-        1
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        41,
-        "SG"
-      ],
-      [
-        "United States",
-        4,
-        "US"
-      ],
-      [
-        "Hong Kong",
-        2,
-        "HK"
-      ],
-      [
-        "China",
-        1,
-        "CN"
-      ]
-    ]
+    "date": "2026-12-19",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      994
+      985
     ],
     [
       "Google",
-      12
+      11
     ],
     [
       "bizidex",
@@ -102,17 +51,17 @@
     ],
     [
       "United States",
-      67,
+      65,
       "US"
     ],
     [
       "China",
-      25,
+      20,
       "CN"
     ],
     [
       "United Kingdom",
-      16,
+      15,
       "GB"
     ],
     [
@@ -138,35 +87,34 @@
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      15
+      14
     ],
     [
       "/categories/electronics.html",
-      9
-    ],
-    [
-      "/guides/",
       8
-    ],
-    [
-      "/black-friday/",
-      7
-    ],
-    [
-      "/brands/",
-      7
     ],
     [
       "/brands/mychway.html",
       7
     ],
     [
-      "/codes/",
+      "/guides/",
       7
+    ],
+    [
+      "/black-friday/",
+      6
+    ],
+    [
+      "/brands/",
+      6
+    ],
+    [
+      "/codes/",
+      6
     ]
   ],
   "daily": [
-    10,
     15,
     12,
     10,
