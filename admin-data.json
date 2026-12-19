@@ -1,34 +1,38 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-19 11:52 UTC",
+  "updated": "2026-12-19 16:55 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1006,
-    "pageviews": 1014,
-    "sessions": 1012,
-    "views24h": 50
+    "visitors": 1008,
+    "pageviews": 1016,
+    "sessions": 1014,
+    "views24h": 52
   },
   "today": {
     "date": "2026-12-19",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 4,
+    "views": 4,
+    "sessions": 4,
     "pages": [
       [
         "/deals/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2.html",
+        2
+      ],
+      [
+        "/deals/hotel-chocolat-espresso-martini-chocolate-velvetised-cream-l.html",
         2
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        4
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        4,
         "SG"
       ]
     ]
@@ -36,7 +40,7 @@
   "sources": [
     [
       "Direct",
-      987
+      989
     ],
     [
       "Google",
@@ -62,7 +66,7 @@
   "countries": [
     [
       "Singapore",
-      852,
+      854,
       "SG"
     ],
     [
@@ -159,6 +163,6 @@
     11,
     8,
     48,
-    2
+    4
   ]
 }
