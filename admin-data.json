@@ -1,19 +1,23 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-20 19:56 UTC",
+  "updated": "2026-12-20 23:21 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1031,
-    "pageviews": 1038,
-    "sessions": 1035,
-    "views24h": 41
+    "visitors": 1037,
+    "pageviews": 1044,
+    "sessions": 1041,
+    "views24h": 47
   },
   "today": {
     "date": "2026-12-20",
-    "visitors": 27,
-    "views": 27,
-    "sessions": 27,
+    "visitors": 33,
+    "views": 33,
+    "sessions": 33,
     "pages": [
+      [
+        "/deals/duracell-2032-lithium-coin-batteries-8-pack-3v-cr2032-s-s-fr.html",
+        2
+      ],
       [
         "/deals/free-clinique-all-about-clean-liquid-facial-soap-200ml-when.html",
         2
@@ -29,27 +33,23 @@
       [
         "/deals/the-glenlivet-founder-s-reserve-single-malt-scotch-whisky-gi.html",
         2
-      ],
-      [
-        "/deals/the-simpsons-holiday-homer-simpson-christmas-lights-tangle-t.html",
-        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        27
+        33
       ]
     ],
     "countries": [
       [
         "Singapore",
-        22,
+        27,
         "SG"
       ],
       [
         "United States",
-        5,
+        6,
         "US"
       ]
     ]
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      1012
+      1018
     ],
     [
       "Google",
@@ -83,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      873,
+      878,
       "SG"
     ],
     [
       "United States",
-      70,
+      71,
       "US"
     ],
     [
@@ -180,6 +180,6 @@
     8,
     48,
     14,
-    27
+    33
   ]
 }
