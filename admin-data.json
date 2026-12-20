@@ -1,68 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-19 21:09 UTC",
+  "updated": "2026-12-20 00:47 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1016,
-    "pageviews": 1024,
-    "sessions": 1022,
-    "views24h": 60
+    "visitors": 1004,
+    "pageviews": 1011,
+    "sessions": 1010,
+    "views24h": 14
   },
   "today": {
-    "date": "2026-12-19",
-    "visitors": 12,
-    "views": 12,
-    "sessions": 12,
-    "pages": [
-      [
-        "/deals/alien-isolation-the-complete-collection-nintendo-switch-game.html",
-        2
-      ],
-      [
-        "/deals/dragon-quest-i-ii-hd-2d-remake-nintendo-switch-2.html",
-        2
-      ],
-      [
-        "/deals/hotel-chocolat-espresso-martini-chocolate-velvetised-cream-l.html",
-        2
-      ],
-      [
-        "/categories/electronics.html",
-        1
-      ],
-      [
-        "/categories/health-beauty.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        12
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        9,
-        "SG"
-      ],
-      [
-        "United States",
-        2,
-        "US"
-      ],
-      [
-        "Hong Kong",
-        1,
-        "HK"
-      ]
-    ]
+    "date": "2026-12-20",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      997
+      985
     ],
     [
       "Google",
@@ -88,12 +46,12 @@
   "countries": [
     [
       "Singapore",
-      859,
+      851,
       "SG"
     ],
     [
       "United States",
-      67,
+      65,
       "US"
     ],
     [
@@ -125,7 +83,7 @@
   "pages": [
     [
       "/",
-      59
+      57
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -136,10 +94,6 @@
       9
     ],
     [
-      "/brands/mychway.html",
-      7
-    ],
-    [
       "/codes/",
       7
     ],
@@ -148,16 +102,19 @@
       7
     ],
     [
-      "/black-friday/",
+      "/brands/",
       6
     ],
     [
-      "/brands/",
+      "/brands/mychway.html",
       6
+    ],
+    [
+      "/categories/gaming.html",
+      5
     ]
   ],
   "daily": [
-    15,
     12,
     10,
     22,
@@ -185,6 +142,6 @@
     11,
     8,
     48,
-    12
+    14
   ]
 }
