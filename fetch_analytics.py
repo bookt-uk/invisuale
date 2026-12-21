@@ -8,6 +8,10 @@ it stale, so the dashboard shows "last updated X" instead of pretending
 there were no visitors.
 
 GA4 property: Invisuale (540668206)
+
+Also pulls Awin clicks / sales / commission (AWIN_PUBLISHER_ID + AWIN_API_TOKEN)
+for the Sales panel. Amazon has no earnings API, so Amazon sales are only in
+Associates Central.
 """
 import json, os, sys, datetime, urllib.request, urllib.parse
 
@@ -26,7 +30,7 @@ def uk_today():
         return datetime.date.today().isoformat()
 
 
-def mark_stale(reason):
+def mark_stale(reason, awin=None):
     """Keep whatever data exists but flag it, so the page can be honest."""
     try:
         with open(OUT) as f:
@@ -35,9 +39,57 @@ def mark_stale(reason):
         return
     d["stale"] = True
     d["stale_reason"] = reason
+    if awin:
+        d["awin"] = awin
     with open(OUT, "w") as f:
         json.dump(d, f, indent=2)
     print(f"analytics: {reason} — existing data marked stale")
+
+
+AWIN_START = datetime.date(2026, 6, 1)  # invisuale joined Awin in June 2026
+
+
+def fetch_awin():
+    """Clicks to shops, sales and commission from Awin's advertiser report.
+    Returns None when the token is missing or the API fails (a 401 here means
+    the token needs regenerating at ui.awin.com/awin-api)."""
+    pid = os.environ.get("AWIN_PUBLISHER_ID", "").strip()
+    tok = os.environ.get("AWIN_API_TOKEN", "").strip()
+    if not (pid and tok):
+        return None
+
+    def summed(start, end):
+        tot = {"clicks": 0, "sales": 0, "value": 0.0, "commission": 0.0}
+        brands = {}
+        d = start
+        while d <= end:  # the report takes at most ~31 days per call
+            e = min(d + datetime.timedelta(days=30), end)
+            req = urllib.request.Request(
+                f"https://api.awin.com/publishers/{pid}/reports/advertiser"
+                f"?startDate={d}&endDate={e}&region=GB&timezone=Europe/London",
+                headers={"Authorization": f"Bearer {tok}"})
+            for r in json.loads(urllib.request.urlopen(req, timeout=60).read()):
+                clicks, sales = r.get("clicks") or 0, r.get("totalNo") or 0
+                comm = float(r.get("totalComm") or 0)
+                b = brands.setdefault(r.get("advertiserName") or str(r.get("advertiserId")), [0, 0, 0.0])
+                b[0] += clicks; b[1] += sales; b[2] += comm
+                tot["clicks"] += clicks; tot["sales"] += sales; tot["commission"] += comm
+                tot["value"] += float(r.get("totalValue") or 0)
+            d = e + datetime.timedelta(days=1)
+        tot["value"], tot["commission"] = round(tot["value"], 2), round(tot["commission"], 2)
+        return tot, brands
+
+    try:
+        today = datetime.date.fromisoformat(uk_today())
+        d28, brands = summed(today - datetime.timedelta(days=27), today)
+        all_time, _ = summed(AWIN_START, today)
+    except Exception as e:
+        print(f"awin: failed ({e})")
+        return None
+    top = sorted(([n, b[0], b[1], round(b[2], 2)] for n, b in brands.items() if b[0] or b[1]),
+                 key=lambda x: (-x[2], -x[1]))[:8]
+    print(f"awin: {d28['clicks']} clicks / {d28['sales']} sales (28d), {all_time['sales']} sales since {AWIN_START}")
+    return {"d28": d28, "all": all_time, "since": AWIN_START.isoformat(), "brands": top}
 
 
 def get_token(sa):
@@ -92,15 +144,24 @@ def pretty_source(s):
 
 
 def main():
+    awin = fetch_awin()
+    if awin is None:  # keep the last good numbers, flagged, rather than showing zeros
+        try:
+            with open(OUT) as f:
+                awin = json.load(f).get("awin")
+            if awin:
+                awin["stale"] = True
+        except Exception:
+            awin = None
     raw = os.environ.get("GA4_SA_KEY", "").strip()
     if not raw:
-        mark_stale("GA4_SA_KEY not set")
+        mark_stale("GA4_SA_KEY not set", awin)
         return 0
     try:
         sa = json.loads(raw)
         token = get_token(sa)
     except Exception as e:
-        mark_stale(f"auth failed: {e}")
+        mark_stale(f"auth failed: {e}", awin)
         return 0
 
     try:
@@ -128,7 +189,7 @@ def main():
         daily = run_report(token, {**d28, "dimensions": D("date"), "metrics": M("screenPageViews"),
                                    "orderBys": [{"dimension": {"dimensionName": "date"}}], "limit": 40})
     except Exception as e:
-        mark_stale(f"GA4 query failed: {e}")
+        mark_stale(f"GA4 query failed: {e}", awin)
         return 0
 
     def country_rows(res):
@@ -158,6 +219,8 @@ def main():
         "daily": [v for _, v in rows(daily)],
     }
     data["totals"]["views24h"] = total(v24, 0)
+    if awin:
+        data["awin"] = awin
 
     with open(OUT, "w") as f:
         json.dump(data, f, indent=2)

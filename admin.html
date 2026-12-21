@@ -98,6 +98,13 @@ svg.spark{width:100%;height:170px;display:block}
   .today{grid-template-columns:1fr;gap:20px}.today>.col{border-right:none;padding:0;border-bottom:1px solid var(--border);padding-bottom:18px}
   .today>.col:last-child{border-bottom:none}}
 @media(max-width:560px){.stats{grid-template-columns:1fr}.grid4{grid-template-columns:1fr}}
+.sales-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 12px}
+.sales-head h2{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800}
+.sales-head span{font-size:12px;color:var(--dim);font-weight:700}
+.stat.money::before{background:linear-gradient(90deg,var(--green),#4ade80)}
+.stat.money .lbl svg{stroke:var(--green)}
+.amz{font-size:13px;color:var(--muted);line-height:1.6;font-weight:600}
+.amz a{color:var(--red2);font-weight:800;text-decoration:none}
 </style>
 </head>
 <body>
@@ -105,6 +112,8 @@ svg.spark{width:100%;height:170px;display:block}
   <div class="logo">IN<span>VISUALE</span><small>Traffic</small></div>
   <div class="htools">
     <a class="btn" href="https://analytics.google.com/analytics/web/#/p540668206" target="_blank">Open GA4 &#8599;</a>
+    <a class="btn" href="https://ui.awin.com/" target="_blank">Awin &#8599;</a>
+    <a class="btn" href="https://affiliate-program.amazon.co.uk/home/reports" target="_blank">Amazon &#8599;</a>
     <a class="btn red" href="/">&larr; Back to site</a>
   </div>
 </header>
@@ -116,6 +125,15 @@ svg.spark{width:100%;height:170px;display:block}
   </div>
 
   <div class="stats" id="stats"></div>
+
+  <div class="sales-head"><h2>Sales</h2><span id="salesMeta"></span></div>
+  <div class="stats" id="salesStats"></div>
+  <div class="grid4" style="grid-template-columns:2fr 1fr;margin-bottom:18px">
+    <div class="panel"><h2>Clicks to shops by brand <small>last 28 days</small></h2><div id="salesBrands"></div></div>
+    <div class="panel"><h2>Amazon</h2><div class="amz">Amazon doesn't share sales through an API, so they can't show here.
+      Check <a href="https://affiliate-program.amazon.co.uk/home/reports" target="_blank">Associates Central &rarr; Reports</a>
+      (tracking IDs <b>invisuale-21</b> for the site and <b>invisuale-amzpage-21</b> for /amazon).</div></div>
+  </div>
 
   <div class="panel today-panel" style="margin-bottom:18px">
     <div class="today-head">
@@ -196,8 +214,32 @@ const ICON = {
   visitors:'<circle cx="9" cy="7" r="4"/><path d="M17 11v-1a4 4 0 0 0-3-3.87M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>',
   views:'<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
   sessions:'<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
-  live:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>'
+  live:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  click:'<path d="M9 9l5 12 1.8-5.2L21 14 9 9z"/><path d="M7.2 2.2 8 5.1M2.2 7.2 5.1 8M5.1 2.2 6.6 3.6"/>',
+  cart:'<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>',
+  pound:'<path d="M18 7a5 5 0 0 0-9 3v9M6 13h8M6 19h12"/>'
 };
+const gbp = n => '£' + Number(n||0).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+function renderSales(a){
+  const meta = document.getElementById('salesMeta');
+  if(!a){
+    meta.textContent = 'Awin numbers appear after the next refresh';
+    document.getElementById('salesStats').innerHTML = '';
+    document.getElementById('salesBrands').innerHTML = '<div style="color:var(--dim);font-size:13px;font-weight:700">Not loaded yet</div>';
+    return;
+  }
+  const since = new Date(a.since).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+  meta.innerHTML = a.stale ? '<span style="color:#f59e0b">&#9888; Awin not updating, last good numbers shown (token may need regenerating)</span>'
+                           : 'Awin partners &middot; sales can take a few days to appear';
+  const box = (lbl,icon,num,sub) => `<div class="panel stat money"><div class="lbl"><svg viewBox="0 0 24 24">${ICON[icon]}</svg>${lbl}</div>
+    <div class="num">${num}</div><div class="sub">${sub}</div></div>`;
+  document.getElementById('salesStats').innerHTML =
+    box('Clicks to shops','click',nf(a.d28.clicks),'last 28 days')+
+    box('Sales','cart',nf(a.d28.sales),'last 28 days &middot; '+gbp(a.d28.value)+' spent')+
+    box('Commission','pound',gbp(a.d28.commission),'last 28 days')+
+    box('All time','pound',gbp(a.all.commission),nf(a.all.sales)+' sales &middot; '+nf(a.all.clicks)+' clicks since '+since);
+  fillBars('salesBrands', (a.brands||[]).map(b=>[b[0]+(b[2]?' &middot; '+b[2]+' sale'+(b[2]>1?'s':'')+' &middot; '+gbp(b[3]):''), b[1]]));
+}
 function stat(lbl,icon,num,sub){
   return `<div class="panel stat"><div class="lbl"><svg viewBox="0 0 24 24">${ICON[icon]}</svg>${lbl}</div>
     <div class="num">${nf(num)}</div><div class="sub">${sub}</div></div>`;
@@ -244,9 +286,10 @@ function render(d){
   // sparkline area chart
   document.getElementById('chartRng').innerHTML = d.range + ' &middot; ' + nf(d.totals.pageviews) + ' views';
   drawSpark(d.daily);
+  renderSales(d.awin);
   document.getElementById('dataNote').innerHTML =
     '<b>About this data:</b> live from Google Analytics (GA4) for invisuale.com. '+
-    'Currently a '+ (d.updated||'snapshot') +' — the daily bot will refresh these numbers automatically once live wiring is switched on. Private page (noindex, not linked publicly).';
+    'Last refreshed '+ (d.updated||'unknown') +', updated every 2 hours. Visitor numbers include bots (bursts from Singapore are bots). Private page (noindex, not linked publicly).';
 }
 function drawSpark(data){
   const W=1000,H=170,pad=6, max=Math.max(1,...data), n=data.length;

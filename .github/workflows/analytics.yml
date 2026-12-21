@@ -25,6 +25,8 @@ jobs:
       - name: Pull GA4 numbers
         env:
           GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+          AWIN_PUBLISHER_ID: ${{ secrets.AWIN_PUBLISHER_ID }}
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
         run: python fetch_analytics.py
 
       - name: Commit if changed
