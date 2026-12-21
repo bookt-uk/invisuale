@@ -1,6 +1,6 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-21 14:55 UTC",
+  "updated": "2026-12-21 15:15 UTC",
   "stale": false,
   "totals": {
     "visitors": 1040,
@@ -186,5 +186,58 @@
     14,
     37,
     11
-  ]
+  ],
+  "awin": {
+    "d28": {
+      "clicks": 20,
+      "sales": 0,
+      "value": 0.0,
+      "commission": 0.0
+    },
+    "all": {
+      "clicks": 237,
+      "sales": 0,
+      "value": 0.0,
+      "commission": 0.0
+    },
+    "since": "2026-06-01",
+    "brands": [
+      [
+        "Bunches.co.uk",
+        5,
+        0,
+        0.0
+      ],
+      [
+        "AATU Dog and Cat Food",
+        4,
+        0,
+        0.0
+      ],
+      [
+        "Compare Parking Prices UK",
+        4,
+        0,
+        0.0
+      ],
+      [
+        "Mystery Box Shop",
+        3,
+        0,
+        0.0
+      ],
+      [
+        "Suttons",
+        2,
+        0,
+        0.0
+      ],
+      [
+        "8wines UK",
+        2,
+        0,
+        0.0
+      ]
+    ]
+  }
 }
