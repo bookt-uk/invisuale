@@ -1,55 +1,43 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-20 23:21 UTC",
+  "updated": "2026-12-21 05:17 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1037,
-    "pageviews": 1044,
-    "sessions": 1041,
-    "views24h": 47
+    "visitors": 1032,
+    "pageviews": 1039,
+    "sessions": 1036,
+    "views24h": 40
   },
   "today": {
-    "date": "2026-12-20",
-    "visitors": 33,
-    "views": 33,
-    "sessions": 33,
+    "date": "2026-12-21",
+    "visitors": 3,
+    "views": 3,
+    "sessions": 3,
     "pages": [
       [
-        "/deals/duracell-2032-lithium-coin-batteries-8-pack-3v-cr2032-s-s-fr.html",
+        "/deals/samsung-q8f-qe75q8faau-75-4k-qled-ultra-hd-smart-tv-wi-fi-gr.html",
         2
       ],
       [
-        "/deals/free-clinique-all-about-clean-liquid-facial-soap-200ml-when.html",
-        2
-      ],
-      [
-        "/deals/mcguigan-black-pinot-grigio-75cl-packaging-may-vary.html",
-        2
-      ],
-      [
-        "/deals/tapo-d235-2k-5mp-battery-doorbell-camera.html",
-        2
-      ],
-      [
-        "/deals/the-glenlivet-founder-s-reserve-single-malt-scotch-whisky-gi.html",
-        2
+        "/deals/tm-lewin-men-s-100-organic-cotton-t-shirt-8-colours-sizes-s.html",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        33
+        3
       ]
     ],
     "countries": [
       [
         "Singapore",
-        27,
+        2,
         "SG"
       ],
       [
         "United States",
-        6,
+        1,
         "US"
       ]
     ]
@@ -57,7 +45,7 @@
   "sources": [
     [
       "Direct",
-      1018
+      1013
     ],
     [
       "Google",
@@ -83,12 +71,12 @@
   "countries": [
     [
       "Singapore",
-      878,
+      884,
       "SG"
     ],
     [
       "United States",
-      71,
+      69,
       "US"
     ],
     [
@@ -108,7 +96,7 @@
     ],
     [
       "Hong Kong",
-      7,
+      6,
       "HK"
     ],
     [
@@ -120,7 +108,7 @@
   "pages": [
     [
       "/",
-      57
+      56
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -139,12 +127,12 @@
       7
     ],
     [
-      "/brands/",
+      "/brands/mychway.html",
       6
     ],
     [
-      "/brands/mychway.html",
-      6
+      "/brands/",
+      5
     ],
     [
       "/categories/gaming.html",
@@ -152,7 +140,6 @@
     ]
   ],
   "daily": [
-    12,
     10,
     22,
     83,
@@ -180,6 +167,7 @@
     8,
     48,
     14,
-    33
+    37,
+    3
   ]
 }
