@@ -1,39 +1,56 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-21 05:17 UTC",
+  "updated": "2026-12-21 14:55 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1032,
-    "pageviews": 1039,
-    "sessions": 1036,
-    "views24h": 40
+    "visitors": 1040,
+    "pageviews": 1047,
+    "sessions": 1045,
+    "views24h": 48
   },
   "today": {
     "date": "2026-12-21",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
+    "visitors": 11,
+    "views": 11,
+    "sessions": 11,
     "pages": [
+      [
+        "/deals/official-atari-joystick-decanter-set-with-2-x-atari-action-b.html",
+        2
+      ],
       [
         "/deals/samsung-q8f-qe75q8faau-75-4k-qled-ultra-hd-smart-tv-wi-fi-gr.html",
         2
       ],
       [
-        "/deals/tm-lewin-men-s-100-organic-cotton-t-shirt-8-colours-sizes-s.html",
+        "/deals/strongbow-original-cider-18-x-440ml-cans-clubcard-price.html",
+        2
+      ],
+      [
+        "/deals/tesco-finest-british-5-cheese-selection-506g-clubcard-price.html",
+        2
+      ],
+      [
+        "/categories/home-living.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        3
+        11
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        9,
         "SG"
+      ],
+      [
+        "China",
+        1,
+        "CN"
       ],
       [
         "United States",
@@ -45,7 +62,7 @@
   "sources": [
     [
       "Direct",
-      1013
+      1021
     ],
     [
       "Google",
@@ -71,7 +88,7 @@
   "countries": [
     [
       "Singapore",
-      884,
+      891,
       "SG"
     ],
     [
@@ -81,7 +98,7 @@
     ],
     [
       "China",
-      20,
+      21,
       "CN"
     ],
     [
@@ -168,6 +185,6 @@
     48,
     14,
     37,
-    3
+    11
   ]
 }
