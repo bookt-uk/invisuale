@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-21 15:15 UTC",
+  "updated": "2026-12-21 22:56 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1040,
-    "pageviews": 1047,
-    "sessions": 1045,
-    "views24h": 48
+    "visitors": 1042,
+    "pageviews": 1049,
+    "sessions": 1047,
+    "views24h": 50
   },
   "today": {
     "date": "2026-12-21",
-    "visitors": 11,
-    "views": 11,
-    "sessions": 11,
+    "visitors": 13,
+    "views": 13,
+    "sessions": 13,
     "pages": [
       [
         "/deals/official-atari-joystick-decanter-set-with-2-x-atari-action-b.html",
@@ -31,20 +31,20 @@
         2
       ],
       [
-        "/categories/home-living.html",
-        1
+        "/deals/wood-textured-scandi-fast-boil-kettle-1-7l-5-colours-to-choo.html",
+        2
       ]
     ],
     "sources": [
       [
         "Direct",
-        11
+        13
       ]
     ],
     "countries": [
       [
         "Singapore",
-        9,
+        11,
         "SG"
       ],
       [
@@ -62,7 +62,7 @@
   "sources": [
     [
       "Direct",
-      1021
+      1023
     ],
     [
       "Google",
@@ -88,7 +88,7 @@
   "countries": [
     [
       "Singapore",
-      891,
+      893,
       "SG"
     ],
     [
@@ -185,7 +185,7 @@
     48,
     14,
     37,
-    11
+    13
   ],
   "awin": {
     "d28": {
