@@ -1,42 +1,78 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-22 06:33 UTC",
+  "updated": "2026-12-22 15:46 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1033,
-    "pageviews": 1040,
-    "sessions": 1038,
-    "views24h": 14
+    "visitors": 1046,
+    "pageviews": 1053,
+    "sessions": 1051,
+    "views24h": 27
   },
   "today": {
     "date": "2026-12-22",
-    "visitors": 1,
-    "views": 1,
-    "sessions": 1,
+    "visitors": 14,
+    "views": 14,
+    "sessions": 14,
     "pages": [
       [
         "/",
+        6
+      ],
+      [
+        "/brands/",
+        1
+      ],
+      [
+        "/categories/electronics.html",
+        1
+      ],
+      [
+        "/categories/fashion-accessories.html",
+        1
+      ],
+      [
+        "/categories/gaming.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        1
+        14
       ]
     ],
     "countries": [
       [
+        "China",
+        9,
+        "CN"
+      ],
+      [
         "",
         1,
         ""
+      ],
+      [
+        "Indonesia",
+        1,
+        "ID"
+      ],
+      [
+        "Singapore",
+        1,
+        "SG"
+      ],
+      [
+        "United Kingdom",
+        1,
+        "GB"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      1014
+      1027
     ],
     [
       "Google",
@@ -62,22 +98,22 @@
   "countries": [
     [
       "Singapore",
-      890,
+      891,
       "SG"
     ],
     [
       "United States",
-      67,
+      68,
       "US"
     ],
     [
       "China",
-      21,
+      30,
       "CN"
     ],
     [
       "United Kingdom",
-      15,
+      16,
       "GB"
     ],
     [
@@ -99,7 +135,7 @@
   "pages": [
     [
       "/",
-      54
+      59
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -107,27 +143,27 @@
     ],
     [
       "/categories/electronics.html",
-      9
+      10
     ],
     [
       "/codes/",
-      7
+      8
     ],
     [
       "/guides/",
       7
     ],
     [
+      "/brands/",
+      6
+    ],
+    [
       "/brands/mychway.html",
       6
     ],
     [
-      "/brands/",
-      5
-    ],
-    [
       "/categories/gaming.html",
-      5
+      6
     ]
   ],
   "daily": [
@@ -159,7 +195,7 @@
     14,
     37,
     13,
-    1
+    14
   ],
   "awin": {
     "d28": {
