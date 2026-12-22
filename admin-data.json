@@ -1,68 +1,42 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-21 22:56 UTC",
+  "updated": "2026-12-22 06:33 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1042,
-    "pageviews": 1049,
-    "sessions": 1047,
-    "views24h": 50
+    "visitors": 1033,
+    "pageviews": 1040,
+    "sessions": 1038,
+    "views24h": 14
   },
   "today": {
-    "date": "2026-12-21",
-    "visitors": 13,
-    "views": 13,
-    "sessions": 13,
+    "date": "2026-12-22",
+    "visitors": 1,
+    "views": 1,
+    "sessions": 1,
     "pages": [
       [
-        "/deals/official-atari-joystick-decanter-set-with-2-x-atari-action-b.html",
-        2
-      ],
-      [
-        "/deals/samsung-q8f-qe75q8faau-75-4k-qled-ultra-hd-smart-tv-wi-fi-gr.html",
-        2
-      ],
-      [
-        "/deals/strongbow-original-cider-18-x-440ml-cans-clubcard-price.html",
-        2
-      ],
-      [
-        "/deals/tesco-finest-british-5-cheese-selection-506g-clubcard-price.html",
-        2
-      ],
-      [
-        "/deals/wood-textured-scandi-fast-boil-kettle-1-7l-5-colours-to-choo.html",
-        2
+        "/",
+        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        13
+        1
       ]
     ],
     "countries": [
       [
-        "Singapore",
-        11,
-        "SG"
-      ],
-      [
-        "China",
+        "",
         1,
-        "CN"
-      ],
-      [
-        "United States",
-        1,
-        "US"
+        ""
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      1023
+      1014
     ],
     [
       "Google",
@@ -88,12 +62,12 @@
   "countries": [
     [
       "Singapore",
-      893,
+      890,
       "SG"
     ],
     [
       "United States",
-      69,
+      67,
       "US"
     ],
     [
@@ -118,14 +92,14 @@
     ],
     [
       "(not set)",
-      5,
+      4,
       "(not set)"
     ]
   ],
   "pages": [
     [
       "/",
-      56
+      54
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -157,7 +131,6 @@
     ]
   ],
   "daily": [
-    10,
     22,
     83,
     28,
@@ -185,7 +158,8 @@
     48,
     14,
     37,
-    13
+    13,
+    1
   ],
   "awin": {
     "d28": {
