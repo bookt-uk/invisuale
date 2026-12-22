@@ -1,22 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-22 15:46 UTC",
+  "updated": "2026-12-22 21:23 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1046,
-    "pageviews": 1053,
-    "sessions": 1051,
-    "views24h": 27
+    "visitors": 1050,
+    "pageviews": 1057,
+    "sessions": 1055,
+    "views24h": 31
   },
   "today": {
     "date": "2026-12-22",
-    "visitors": 14,
-    "views": 14,
-    "sessions": 14,
+    "visitors": 18,
+    "views": 18,
+    "sessions": 18,
     "pages": [
       [
         "/",
         6
+      ],
+      [
+        "/deals/samsung-58-crystal-uhd-u8020h-4k-samsung-vision-ai-smart-tv.html",
+        2
       ],
       [
         "/brands/",
@@ -29,16 +33,16 @@
       [
         "/categories/fashion-accessories.html",
         1
-      ],
-      [
-        "/categories/gaming.html",
-        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        14
+        17
+      ],
+      [
+        "(not set)",
+        1
       ]
     ],
     "countries": [
@@ -46,6 +50,16 @@
         "China",
         9,
         "CN"
+      ],
+      [
+        "Singapore",
+        4,
+        "SG"
+      ],
+      [
+        "United States",
+        2,
+        "US"
       ],
       [
         "",
@@ -56,23 +70,13 @@
         "Indonesia",
         1,
         "ID"
-      ],
-      [
-        "Singapore",
-        1,
-        "SG"
-      ],
-      [
-        "United Kingdom",
-        1,
-        "GB"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      1027
+      1030
     ],
     [
       "Google",
@@ -83,27 +87,27 @@
       3
     ],
     [
+      "(not set)",
+      2
+    ],
+    [
       "google.com",
       2
     ],
     [
       "serpcraft.online",
       2
-    ],
-    [
-      "(not set)",
-      1
     ]
   ],
   "countries": [
     [
       "Singapore",
-      891,
+      894,
       "SG"
     ],
     [
       "United States",
-      68,
+      69,
       "US"
     ],
     [
@@ -195,7 +199,7 @@
     14,
     37,
     13,
-    14
+    18
   ],
   "awin": {
     "d28": {
