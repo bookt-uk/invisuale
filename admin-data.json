@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-23 11:21 UTC",
+  "updated": "2026-12-23 18:56 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1036,
-    "pageviews": 1043,
-    "sessions": 1041,
-    "views24h": 26
+    "visitors": 1040,
+    "pageviews": 1047,
+    "sessions": 1045,
+    "views24h": 30
   },
   "today": {
     "date": "2026-12-23",
-    "visitors": 7,
-    "views": 7,
-    "sessions": 7,
+    "visitors": 11,
+    "views": 11,
+    "sessions": 11,
     "pages": [
       [
         "/guides/spot-a-real-deal-vs-fake-discount.html",
@@ -23,51 +23,51 @@
         1
       ],
       [
+        "/about.html",
+        1
+      ],
+      [
+        "/categories/broadband-phone-contracts.html",
+        1
+      ],
+      [
         "/categories/index.html",
-        1
-      ],
-      [
-        "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
-        1
-      ],
-      [
-        "/deals/spyro-a-realm-beyond-ps5-xbox-series-x-nintendo-switch-2-pre.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        7
+        11
       ]
     ],
     "countries": [
       [
         "Singapore",
-        4,
+        6,
         "SG"
       ],
       [
         "China",
-        1,
+        2,
         "CN"
+      ],
+      [
+        "United States",
+        2,
+        "US"
       ],
       [
         "Czechia",
         1,
         "CZ"
-      ],
-      [
-        "United States",
-        1,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      1017
+      1021
     ],
     [
       "Google",
@@ -93,17 +93,17 @@
   "countries": [
     [
       "Singapore",
-      889,
+      891,
       "SG"
     ],
     [
       "United States",
-      67,
+      68,
       "US"
     ],
     [
       "China",
-      25,
+      26,
       "CN"
     ],
     [
@@ -145,15 +145,15 @@
       7
     ],
     [
+      "/guides/",
+      7
+    ],
+    [
       "/brands/mychway.html",
       6
     ],
     [
       "/categories/gaming.html",
-      6
-    ],
-    [
-      "/guides/",
       6
     ],
     [
@@ -190,7 +190,7 @@
     37,
     13,
     19,
-    7
+    11
   ],
   "awin": {
     "d28": {
