@@ -1,82 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-22 21:23 UTC",
+  "updated": "2026-12-23 02:08 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1050,
-    "pageviews": 1057,
-    "sessions": 1055,
-    "views24h": 31
+    "visitors": 1029,
+    "pageviews": 1036,
+    "sessions": 1034,
+    "views24h": 19
   },
   "today": {
-    "date": "2026-12-22",
-    "visitors": 18,
-    "views": 18,
-    "sessions": 18,
-    "pages": [
-      [
-        "/",
-        6
-      ],
-      [
-        "/deals/samsung-58-crystal-uhd-u8020h-4k-samsung-vision-ai-smart-tv.html",
-        2
-      ],
-      [
-        "/brands/",
-        1
-      ],
-      [
-        "/categories/electronics.html",
-        1
-      ],
-      [
-        "/categories/fashion-accessories.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        17
-      ],
-      [
-        "(not set)",
-        1
-      ]
-    ],
-    "countries": [
-      [
-        "China",
-        9,
-        "CN"
-      ],
-      [
-        "Singapore",
-        4,
-        "SG"
-      ],
-      [
-        "United States",
-        2,
-        "US"
-      ],
-      [
-        "",
-        1,
-        ""
-      ],
-      [
-        "Indonesia",
-        1,
-        "ID"
-      ]
-    ]
+    "date": "2026-12-23",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      1030
+      1009
     ],
     [
       "Google",
@@ -102,17 +46,17 @@
   "countries": [
     [
       "Singapore",
-      894,
+      885,
       "SG"
     ],
     [
       "United States",
-      69,
+      66,
       "US"
     ],
     [
       "China",
-      30,
+      24,
       "CN"
     ],
     [
@@ -139,7 +83,7 @@
   "pages": [
     [
       "/",
-      59
+      55
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -147,19 +91,11 @@
     ],
     [
       "/categories/electronics.html",
-      10
+      9
     ],
     [
       "/codes/",
-      8
-    ],
-    [
-      "/guides/",
       7
-    ],
-    [
-      "/brands/",
-      6
     ],
     [
       "/brands/mychway.html",
@@ -168,10 +104,17 @@
     [
       "/categories/gaming.html",
       6
+    ],
+    [
+      "/guides/",
+      6
+    ],
+    [
+      "/brands/",
+      5
     ]
   ],
   "daily": [
-    22,
     83,
     28,
     49,
@@ -199,7 +142,7 @@
     14,
     37,
     13,
-    18
+    19
   ],
   "awin": {
     "d28": {
