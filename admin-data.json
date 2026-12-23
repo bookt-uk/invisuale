@@ -1,26 +1,73 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-23 02:08 UTC",
+  "updated": "2026-12-23 11:21 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1029,
-    "pageviews": 1036,
-    "sessions": 1034,
-    "views24h": 19
+    "visitors": 1036,
+    "pageviews": 1043,
+    "sessions": 1041,
+    "views24h": 26
   },
   "today": {
     "date": "2026-12-23",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 7,
+    "views": 7,
+    "sessions": 7,
+    "pages": [
+      [
+        "/guides/spot-a-real-deal-vs-fake-discount.html",
+        2
+      ],
+      [
+        "/",
+        1
+      ],
+      [
+        "/categories/index.html",
+        1
+      ],
+      [
+        "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
+        1
+      ],
+      [
+        "/deals/spyro-a-realm-beyond-ps5-xbox-series-x-nintendo-switch-2-pre.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        7
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        4,
+        "SG"
+      ],
+      [
+        "China",
+        1,
+        "CN"
+      ],
+      [
+        "Czechia",
+        1,
+        "CZ"
+      ],
+      [
+        "United States",
+        1,
+        "US"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      1009
+      1017
     ],
     [
       "Google",
@@ -31,32 +78,32 @@
       3
     ],
     [
-      "(not set)",
-      2
-    ],
-    [
       "google.com",
       2
     ],
     [
       "serpcraft.online",
       2
+    ],
+    [
+      "(not set)",
+      1
     ]
   ],
   "countries": [
     [
       "Singapore",
-      885,
+      889,
       "SG"
     ],
     [
       "United States",
-      66,
+      67,
       "US"
     ],
     [
       "China",
-      24,
+      25,
       "CN"
     ],
     [
@@ -76,14 +123,14 @@
     ],
     [
       "(not set)",
-      4,
+      5,
       "(not set)"
     ]
   ],
   "pages": [
     [
       "/",
-      55
+      56
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -142,17 +189,18 @@
     14,
     37,
     13,
-    19
+    19,
+    7
   ],
   "awin": {
     "d28": {
-      "clicks": 20,
+      "clicks": 21,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
     },
     "all": {
-      "clicks": 237,
+      "clicks": 238,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -167,7 +215,7 @@
       ],
       [
         "AATU Dog and Cat Food",
-        4,
+        5,
         0,
         0.0
       ],
