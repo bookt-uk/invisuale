@@ -1,26 +1,54 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-24 00:10 UTC",
+  "updated": "2026-12-24 08:41 UTC",
   "stale": false,
   "totals": {
-    "visitors": 958,
-    "pageviews": 965,
-    "sessions": 963,
-    "views24h": 12
+    "visitors": 963,
+    "pageviews": 970,
+    "sessions": 968,
+    "views24h": 17
   },
   "today": {
     "date": "2026-12-24",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 4,
+    "views": 4,
+    "sessions": 4,
+    "pages": [
+      [
+        "/categories/family-kids.html",
+        1
+      ],
+      [
+        "/deals/12-callaway-golf-hex-soft-golf-balls.html",
+        1
+      ],
+      [
+        "/deals/ribena-blackcurrant-juice-drink-cartons-6-x-250ml-1-35-1-27.html",
+        1
+      ],
+      [
+        "/guides/spot-a-real-deal-vs-fake-discount.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        4
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        4,
+        "SG"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      939
+      944
     ],
     [
       "Google",
@@ -46,7 +74,7 @@
   "countries": [
     [
       "Singapore",
-      815,
+      819,
       "SG"
     ],
     [
@@ -142,7 +170,8 @@
     37,
     13,
     19,
-    12
+    13,
+    4
   ],
   "awin": {
     "d28": {
