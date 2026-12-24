@@ -1,73 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-23 18:56 UTC",
+  "updated": "2026-12-24 00:10 UTC",
   "stale": false,
   "totals": {
-    "visitors": 1040,
-    "pageviews": 1047,
-    "sessions": 1045,
-    "views24h": 30
+    "visitors": 958,
+    "pageviews": 965,
+    "sessions": 963,
+    "views24h": 12
   },
   "today": {
-    "date": "2026-12-23",
-    "visitors": 11,
-    "views": 11,
-    "sessions": 11,
-    "pages": [
-      [
-        "/guides/spot-a-real-deal-vs-fake-discount.html",
-        2
-      ],
-      [
-        "/",
-        1
-      ],
-      [
-        "/about.html",
-        1
-      ],
-      [
-        "/categories/broadband-phone-contracts.html",
-        1
-      ],
-      [
-        "/categories/index.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        11
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        6,
-        "SG"
-      ],
-      [
-        "China",
-        2,
-        "CN"
-      ],
-      [
-        "United States",
-        2,
-        "US"
-      ],
-      [
-        "Czechia",
-        1,
-        "CZ"
-      ]
-    ]
+    "date": "2026-12-24",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      1021
+      939
     ],
     [
       "Google",
@@ -93,12 +46,12 @@
   "countries": [
     [
       "Singapore",
-      891,
+      815,
       "SG"
     ],
     [
       "United States",
-      68,
+      64,
       "US"
     ],
     [
@@ -113,7 +66,7 @@
     ],
     [
       "Japan",
-      9,
+      8,
       "JP"
     ],
     [
@@ -130,7 +83,7 @@
   "pages": [
     [
       "/",
-      56
+      51
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -141,28 +94,27 @@
       9
     ],
     [
-      "/codes/",
-      7
-    ],
-    [
-      "/guides/",
-      7
-    ],
-    [
-      "/brands/mychway.html",
-      6
-    ],
-    [
       "/categories/gaming.html",
       6
     ],
     [
-      "/brands/",
+      "/guides/",
+      6
+    ],
+    [
+      "/brands/mychway.html",
       5
+    ],
+    [
+      "/codes/",
+      5
+    ],
+    [
+      "/brands/",
+      4
     ]
   ],
   "daily": [
-    83,
     28,
     49,
     75,
@@ -190,7 +142,7 @@
     37,
     13,
     19,
-    11
+    12
   ],
   "awin": {
     "d28": {
