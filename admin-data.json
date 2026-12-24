@@ -1,21 +1,25 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-24 08:41 UTC",
+  "updated": "2026-12-24 17:10 UTC",
   "stale": false,
   "totals": {
-    "visitors": 963,
-    "pageviews": 970,
-    "sessions": 968,
-    "views24h": 17
+    "visitors": 965,
+    "pageviews": 972,
+    "sessions": 970,
+    "views24h": 19
   },
   "today": {
     "date": "2026-12-24",
-    "visitors": 4,
-    "views": 4,
-    "sessions": 4,
+    "visitors": 6,
+    "views": 6,
+    "sessions": 6,
     "pages": [
       [
         "/categories/family-kids.html",
+        1
+      ],
+      [
+        "/deals/007-first-light-xbox-series-x-s-pc-w-code.html",
         1
       ],
       [
@@ -27,20 +31,20 @@
         1
       ],
       [
-        "/guides/spot-a-real-deal-vs-fake-discount.html",
+        "/guides/buy-it-for-life-homeware-guide.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        4
+        6
       ]
     ],
     "countries": [
       [
         "Singapore",
-        4,
+        6,
         "SG"
       ]
     ]
@@ -48,7 +52,7 @@
   "sources": [
     [
       "Direct",
-      944
+      946
     ],
     [
       "Google",
@@ -74,7 +78,7 @@
   "countries": [
     [
       "Singapore",
-      819,
+      821,
       "SG"
     ],
     [
@@ -171,7 +175,7 @@
     13,
     19,
     13,
-    4
+    6
   ],
   "awin": {
     "d28": {
