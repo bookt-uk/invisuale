@@ -1,22 +1,22 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-25 13:31 UTC",
+  "updated": "2026-12-25 19:43 UTC",
   "stale": false,
   "totals": {
-    "visitors": 953,
-    "pageviews": 960,
-    "sessions": 956,
-    "views24h": 22
+    "visitors": 965,
+    "pageviews": 972,
+    "sessions": 969,
+    "views24h": 34
   },
   "today": {
     "date": "2026-12-25",
-    "visitors": 8,
-    "views": 8,
-    "sessions": 8,
+    "visitors": 20,
+    "views": 20,
+    "sessions": 20,
     "pages": [
       [
         "/",
-        1
+        2
       ],
       [
         "/brands/",
@@ -38,10 +38,15 @@
     "sources": [
       [
         "Direct",
-        8
+        20
       ]
     ],
     "countries": [
+      [
+        "Singapore",
+        12,
+        "SG"
+      ],
       [
         "United States",
         8,
@@ -52,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      934
+      946
     ],
     [
       "Google",
@@ -78,7 +83,7 @@
   "countries": [
     [
       "Singapore",
-      802,
+      814,
       "SG"
     ],
     [
@@ -115,7 +120,7 @@
   "pages": [
     [
       "/",
-      52
+      53
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -175,7 +180,7 @@
     19,
     13,
     14,
-    8
+    20
   ],
   "awin": {
     "d28": {
