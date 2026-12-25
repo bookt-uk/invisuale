@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-25 19:43 UTC",
+  "updated": "2026-12-25 23:52 UTC",
   "stale": false,
   "totals": {
-    "visitors": 965,
-    "pageviews": 972,
-    "sessions": 969,
-    "views24h": 34
+    "visitors": 966,
+    "pageviews": 973,
+    "sessions": 970,
+    "views24h": 35
   },
   "today": {
     "date": "2026-12-25",
-    "visitors": 20,
-    "views": 20,
-    "sessions": 20,
+    "visitors": 21,
+    "views": 21,
+    "sessions": 21,
     "pages": [
       [
         "/",
@@ -38,13 +38,13 @@
     "sources": [
       [
         "Direct",
-        20
+        21
       ]
     ],
     "countries": [
       [
         "Singapore",
-        12,
+        13,
         "SG"
       ],
       [
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      946
+      947
     ],
     [
       "Google",
@@ -83,7 +83,7 @@
   "countries": [
     [
       "Singapore",
-      814,
+      815,
       "SG"
     ],
     [
@@ -180,7 +180,7 @@
     19,
     13,
     14,
-    20
+    21
   ],
   "awin": {
     "d28": {
