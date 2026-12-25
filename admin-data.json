@@ -1,58 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-24 22:44 UTC",
+  "updated": "2026-12-25 05:44 UTC",
   "stale": false,
   "totals": {
-    "visitors": 965,
-    "pageviews": 972,
-    "sessions": 970,
-    "views24h": 19
+    "visitors": 945,
+    "pageviews": 952,
+    "sessions": 949,
+    "views24h": 14
   },
   "today": {
-    "date": "2026-12-24",
-    "visitors": 6,
-    "views": 6,
-    "sessions": 6,
-    "pages": [
-      [
-        "/categories/family-kids.html",
-        1
-      ],
-      [
-        "/deals/007-first-light-xbox-series-x-s-pc-w-code.html",
-        1
-      ],
-      [
-        "/deals/12-callaway-golf-hex-soft-golf-balls.html",
-        1
-      ],
-      [
-        "/deals/ribena-blackcurrant-juice-drink-cartons-6-x-250ml-1-35-1-27.html",
-        1
-      ],
-      [
-        "/guides/buy-it-for-life-homeware-guide.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        6
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        6,
-        "SG"
-      ]
-    ]
+    "date": "2026-12-25",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      946
+      926
     ],
     [
       "Google",
@@ -78,7 +46,7 @@
   "countries": [
     [
       "Singapore",
-      821,
+      802,
       "SG"
     ],
     [
@@ -123,7 +91,7 @@
     ],
     [
       "/categories/electronics.html",
-      9
+      8
     ],
     [
       "/categories/gaming.html",
@@ -147,7 +115,6 @@
     ]
   ],
   "daily": [
-    28,
     49,
     75,
     41,
@@ -175,7 +142,7 @@
     13,
     19,
     13,
-    6
+    14
   ],
   "awin": {
     "d28": {
