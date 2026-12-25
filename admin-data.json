@@ -1,26 +1,58 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-25 05:44 UTC",
+  "updated": "2026-12-25 13:31 UTC",
   "stale": false,
   "totals": {
-    "visitors": 945,
-    "pageviews": 952,
-    "sessions": 949,
-    "views24h": 14
+    "visitors": 953,
+    "pageviews": 960,
+    "sessions": 956,
+    "views24h": 22
   },
   "today": {
     "date": "2026-12-25",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
+    "pages": [
+      [
+        "/",
+        1
+      ],
+      [
+        "/brands/",
+        1
+      ],
+      [
+        "/categories/electronics.html",
+        1
+      ],
+      [
+        "/categories/fashion-accessories.html",
+        1
+      ],
+      [
+        "/categories/gaming.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        8
+      ]
+    ],
+    "countries": [
+      [
+        "United States",
+        8,
+        "US"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      926
+      934
     ],
     [
       "Google",
@@ -51,7 +83,7 @@
     ],
     [
       "United States",
-      64,
+      72,
       "US"
     ],
     [
@@ -83,7 +115,7 @@
   "pages": [
     [
       "/",
-      51
+      52
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -91,27 +123,27 @@
     ],
     [
       "/categories/electronics.html",
-      8
+      9
     ],
     [
       "/categories/gaming.html",
-      6
+      7
     ],
     [
       "/guides/",
       6
     ],
     [
+      "/brands/",
+      5
+    ],
+    [
       "/brands/mychway.html",
       5
     ],
     [
-      "/codes/",
+      "/categories/fashion-accessories.html",
       5
-    ],
-    [
-      "/brands/",
-      4
     ]
   ],
   "daily": [
@@ -142,7 +174,8 @@
     13,
     19,
     13,
-    14
+    14,
+    8
   ],
   "awin": {
     "d28": {
