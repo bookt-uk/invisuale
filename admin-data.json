@@ -1,31 +1,53 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-26 05:39 UTC",
+  "updated": "2026-12-26 12:50 UTC",
   "stale": false,
   "totals": {
-    "visitors": 918,
-    "pageviews": 925,
-    "sessions": 921,
-    "views24h": 22
+    "visitors": 922,
+    "pageviews": 930,
+    "sessions": 926,
+    "views24h": 27
   },
   "today": {
     "date": "2026-12-26",
-    "visitors": 1,
-    "views": 1,
-    "sessions": 1,
+    "visitors": 5,
+    "views": 6,
+    "sessions": 5,
     "pages": [
       [
         "/",
+        3
+      ],
+      [
+        "/about.html",
+        1
+      ],
+      [
+        "/deals/adidas-kids-cushioned-crew-socks-6-pairs-age-6-7.html",
+        1
+      ],
+      [
+        "/deals/ghost-of-yotei-ps5-click-and-collect-only.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        1
+        5
       ]
     ],
     "countries": [
+      [
+        "China",
+        2,
+        "CN"
+      ],
+      [
+        "Singapore",
+        2,
+        "SG"
+      ],
       [
         "United States",
         1,
@@ -36,7 +58,7 @@
   "sources": [
     [
       "Direct",
-      900
+      904
     ],
     [
       "Google",
@@ -62,7 +84,7 @@
   "countries": [
     [
       "Singapore",
-      773,
+      775,
       "SG"
     ],
     [
@@ -72,7 +94,7 @@
     ],
     [
       "China",
-      25,
+      27,
       "CN"
     ],
     [
@@ -99,7 +121,7 @@
   "pages": [
     [
       "/",
-      52
+      54
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
@@ -159,7 +181,7 @@
     13,
     14,
     21,
-    1
+    6
   ],
   "awin": {
     "d28": {
