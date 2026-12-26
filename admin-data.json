@@ -1,55 +1,34 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-25 23:52 UTC",
+  "updated": "2026-12-26 05:39 UTC",
   "stale": false,
   "totals": {
-    "visitors": 966,
-    "pageviews": 973,
-    "sessions": 970,
-    "views24h": 35
+    "visitors": 918,
+    "pageviews": 925,
+    "sessions": 921,
+    "views24h": 22
   },
   "today": {
-    "date": "2026-12-25",
-    "visitors": 21,
-    "views": 21,
-    "sessions": 21,
+    "date": "2026-12-26",
+    "visitors": 1,
+    "views": 1,
+    "sessions": 1,
     "pages": [
       [
         "/",
-        2
-      ],
-      [
-        "/brands/",
-        1
-      ],
-      [
-        "/categories/electronics.html",
-        1
-      ],
-      [
-        "/categories/fashion-accessories.html",
-        1
-      ],
-      [
-        "/categories/gaming.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        21
+        1
       ]
     ],
     "countries": [
       [
-        "Singapore",
-        13,
-        "SG"
-      ],
-      [
         "United States",
-        8,
+        1,
         "US"
       ]
     ]
@@ -57,11 +36,11 @@
   "sources": [
     [
       "Direct",
-      947
+      900
     ],
     [
       "Google",
-      11
+      10
     ],
     [
       "bizidex",
@@ -83,22 +62,22 @@
   "countries": [
     [
       "Singapore",
-      815,
+      773,
       "SG"
     ],
     [
       "United States",
-      72,
+      69,
       "US"
     ],
     [
       "China",
-      26,
+      25,
       "CN"
     ],
     [
       "United Kingdom",
-      16,
+      14,
       "GB"
     ],
     [
@@ -120,11 +99,11 @@
   "pages": [
     [
       "/",
-      53
+      52
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      14
+      13
     ],
     [
       "/categories/electronics.html",
@@ -135,24 +114,23 @@
       7
     ],
     [
-      "/guides/",
-      6
-    ],
-    [
       "/brands/",
-      5
-    ],
-    [
-      "/brands/mychway.html",
       5
     ],
     [
       "/categories/fashion-accessories.html",
       5
+    ],
+    [
+      "/categories/health-beauty.html",
+      5
+    ],
+    [
+      "/codes/",
+      5
     ]
   ],
   "daily": [
-    49,
     75,
     41,
     99,
@@ -180,11 +158,12 @@
     19,
     13,
     14,
-    21
+    21,
+    1
   ],
   "awin": {
     "d28": {
-      "clicks": 21,
+      "clicks": 19,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -205,7 +184,7 @@
       ],
       [
         "AATU Dog and Cat Food",
-        5,
+        4,
         0,
         0.0
       ],
@@ -216,13 +195,13 @@
         0.0
       ],
       [
-        "Mystery Box Shop",
-        3,
+        "Suttons",
+        2,
         0,
         0.0
       ],
       [
-        "Suttons",
+        "Mystery Box Shop",
         2,
         0,
         0.0
