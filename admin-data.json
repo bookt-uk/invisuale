@@ -1,76 +1,54 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-26 23:33 UTC",
+  "updated": "2026-12-27 05:29 UTC",
   "stale": false,
   "totals": {
-    "visitors": 930,
-    "pageviews": 938,
-    "sessions": 934,
-    "views24h": 35
+    "visitors": 857,
+    "pageviews": 865,
+    "sessions": 861,
+    "views24h": 16
   },
   "today": {
-    "date": "2026-12-26",
-    "visitors": 13,
-    "views": 14,
-    "sessions": 13,
+    "date": "2026-12-27",
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
     "pages": [
       [
-        "/",
-        3
-      ],
-      [
-        "/about.html",
+        "/deals/dying-light-2-stay-human-digital-extras-edition-pc-key.html",
         1
       ],
       [
-        "/deals/adidas-kids-cushioned-crew-socks-6-pairs-age-6-7.html",
-        1
-      ],
-      [
-        "/deals/amd-ryzen-7-9800x3d-8-core-16-thread-processor-4-7ghz-120w-l.html",
-        1
-      ],
-      [
-        "/deals/atomfall-ps5-game.html",
+        "/deals/spirit-of-the-north-enhanced-edition-ps5.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        13
+        2
       ]
     ],
     "countries": [
       [
         "Singapore",
-        9,
+        2,
         "SG"
-      ],
-      [
-        "China",
-        3,
-        "CN"
-      ],
-      [
-        "United States",
-        1,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      912
+      842
     ],
     [
       "Google",
-      10
+      8
     ],
     [
       "bizidex",
-      3
+      2
     ],
     [
       "google.com",
@@ -88,12 +66,12 @@
   "countries": [
     [
       "Singapore",
-      782,
+      714,
       "SG"
     ],
     [
       "United States",
-      69,
+      67,
       "US"
     ],
     [
@@ -103,7 +81,7 @@
     ],
     [
       "United Kingdom",
-      14,
+      12,
       "GB"
     ],
     [
@@ -125,11 +103,11 @@
   "pages": [
     [
       "/",
-      54
+      50
     ],
     [
       "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      13
+      11
     ],
     [
       "/categories/electronics.html",
@@ -157,7 +135,6 @@
     ]
   ],
   "daily": [
-    75,
     41,
     99,
     30,
@@ -185,17 +162,18 @@
     13,
     14,
     21,
-    14
+    14,
+    2
   ],
   "awin": {
     "d28": {
-      "clicks": 19,
+      "clicks": 20,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
     },
     "all": {
-      "clicks": 238,
+      "clicks": 239,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -235,6 +213,12 @@
       [
         "8wines UK",
         2,
+        0,
+        0.0
+      ],
+      [
+        "Morish Snacks",
+        1,
         0,
         0.0
       ]
