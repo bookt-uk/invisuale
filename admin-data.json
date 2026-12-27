@@ -1,58 +1,63 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-27 13:00 UTC",
+  "updated": "2026-12-27 18:48 UTC",
   "stale": false,
   "totals": {
-    "visitors": 865,
-    "pageviews": 873,
-    "sessions": 869,
-    "views24h": 24
+    "visitors": 877,
+    "pageviews": 885,
+    "sessions": 879,
+    "views24h": 36
   },
   "today": {
     "date": "2026-12-27",
-    "visitors": 10,
-    "views": 10,
-    "sessions": 10,
+    "visitors": 22,
+    "views": 22,
+    "sessions": 22,
     "pages": [
+      [
+        "/deals/adidas-cushioned-crew-socks-6-pairs-black-size-6-5-8-others.html",
+        1
+      ],
       [
         "/deals/annual-2027-lego-pok-mon-wwe-f1-hot-wheels-dr-who-science-mu.html",
         1
       ],
       [
+        "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
+        1
+      ],
+      [
+        "/deals/downton-abbey-3-film-collection-4k-uhd-prime-video-to-buy.html",
+        1
+      ],
+      [
         "/deals/dying-light-2-stay-human-digital-extras-edition-pc-key.html",
-        1
-      ],
-      [
-        "/deals/halfords-advanced-121-piece-mobile-car-maintenance-tool-kit.html",
-        1
-      ],
-      [
-        "/deals/monitor-audio-radius-90-bookshelf-speakers-gloss-black-6-yea.html",
-        1
-      ],
-      [
-        "/deals/quixo-gravy-granules-300g.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        10
+        22
       ]
     ],
     "countries": [
       [
         "Singapore",
-        10,
+        20,
         "SG"
+      ],
+      [
+        "United States",
+        2,
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      850
+      862
     ],
     [
       "Google",
@@ -78,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      722,
+      732,
       "SG"
     ],
     [
       "United States",
-      67,
+      69,
       "US"
     ],
     [
@@ -175,7 +180,7 @@
     14,
     21,
     14,
-    10
+    22
   ],
   "awin": {
     "d28": {
