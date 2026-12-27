@@ -1,38 +1,50 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-27 05:29 UTC",
+  "updated": "2026-12-27 13:00 UTC",
   "stale": false,
   "totals": {
-    "visitors": 857,
-    "pageviews": 865,
-    "sessions": 861,
-    "views24h": 16
+    "visitors": 865,
+    "pageviews": 873,
+    "sessions": 869,
+    "views24h": 24
   },
   "today": {
     "date": "2026-12-27",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 10,
+    "views": 10,
+    "sessions": 10,
     "pages": [
+      [
+        "/deals/annual-2027-lego-pok-mon-wwe-f1-hot-wheels-dr-who-science-mu.html",
+        1
+      ],
       [
         "/deals/dying-light-2-stay-human-digital-extras-edition-pc-key.html",
         1
       ],
       [
-        "/deals/spirit-of-the-north-enhanced-edition-ps5.html",
+        "/deals/halfords-advanced-121-piece-mobile-car-maintenance-tool-kit.html",
+        1
+      ],
+      [
+        "/deals/monitor-audio-radius-90-bookshelf-speakers-gloss-black-6-yea.html",
+        1
+      ],
+      [
+        "/deals/quixo-gravy-granules-300g.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        10
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        10,
         "SG"
       ]
     ]
@@ -40,7 +52,7 @@
   "sources": [
     [
       "Direct",
-      842
+      850
     ],
     [
       "Google",
@@ -66,7 +78,7 @@
   "countries": [
     [
       "Singapore",
-      714,
+      722,
       "SG"
     ],
     [
@@ -163,7 +175,7 @@
     14,
     21,
     14,
-    2
+    10
   ],
   "awin": {
     "d28": {
