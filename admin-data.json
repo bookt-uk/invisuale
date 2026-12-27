@@ -1,21 +1,29 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-27 18:48 UTC",
+  "updated": "2026-12-27 23:42 UTC",
   "stale": false,
   "totals": {
-    "visitors": 877,
-    "pageviews": 885,
-    "sessions": 879,
-    "views24h": 36
+    "visitors": 884,
+    "pageviews": 892,
+    "sessions": 886,
+    "views24h": 43
   },
   "today": {
     "date": "2026-12-27",
-    "visitors": 22,
-    "views": 22,
-    "sessions": 22,
+    "visitors": 29,
+    "views": 29,
+    "sessions": 29,
     "pages": [
       [
+        "/deals/38-ps4-ps5-deals-from-1-64-fahrenheit-towerfall-ascension-2.html",
+        1
+      ],
+      [
         "/deals/adidas-cushioned-crew-socks-6-pairs-black-size-6-5-8-others.html",
+        1
+      ],
+      [
+        "/deals/adidas-terrex-anylander-hiking-shoes-black.html",
         1
       ],
       [
@@ -25,31 +33,23 @@
       [
         "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
         1
-      ],
-      [
-        "/deals/downton-abbey-3-film-collection-4k-uhd-prime-video-to-buy.html",
-        1
-      ],
-      [
-        "/deals/dying-light-2-stay-human-digital-extras-edition-pc-key.html",
-        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        22
+        29
       ]
     ],
     "countries": [
       [
         "Singapore",
-        20,
+        26,
         "SG"
       ],
       [
         "United States",
-        2,
+        3,
         "US"
       ]
     ]
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      862
+      869
     ],
     [
       "Google",
@@ -83,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      732,
+      738,
       "SG"
     ],
     [
       "United States",
-      69,
+      70,
       "US"
     ],
     [
@@ -180,7 +180,7 @@
     14,
     21,
     14,
-    22
+    29
   ],
   "awin": {
     "d28": {
