@@ -1,46 +1,63 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-28 05:59 UTC",
+  "updated": "2026-12-28 16:18 UTC",
   "stale": false,
   "totals": {
-    "visitors": 853,
-    "pageviews": 858,
-    "sessions": 853,
-    "views24h": 36
+    "visitors": 860,
+    "pageviews": 865,
+    "sessions": 862,
+    "views24h": 43
   },
   "today": {
     "date": "2026-12-28",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 9,
+    "views": 9,
+    "sessions": 9,
     "pages": [
+      [
+        "/categories/groceries.html",
+        1
+      ],
+      [
+        "/deals/divinity-original-sin-2-nintendo-switch-2-edition.html",
+        1
+      ],
+      [
+        "/deals/hidden-cats-in-christmas-xbox-one-xbox-series-x-s-pc-xbox-cl.html",
+        1
+      ],
       [
         "/deals/regatta-men-s-aldthorn-padded-jacket-denin-navy-water-repell.html",
         1
       ],
       [
-        "/deals/scrooged-blu-ray-free-c-c.html",
+        "/deals/regatta-men-s-nyborg-quilted-padded-jacket-in-4-colours-with.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        9
       ]
     ],
     "countries": [
       [
         "Singapore",
-        2,
+        6,
         "SG"
+      ],
+      [
+        "United States",
+        3,
+        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      840
+      847
     ],
     [
       "Google",
@@ -66,12 +83,12 @@
   "countries": [
     [
       "Singapore",
-      709,
+      713,
       "SG"
     ],
     [
       "United States",
-      70,
+      73,
       "US"
     ],
     [
@@ -126,11 +143,11 @@
       5
     ],
     [
-      "/categories/health-beauty.html",
+      "/categories/groceries.html",
       5
     ],
     [
-      "/codes/",
+      "/categories/health-beauty.html",
       5
     ]
   ],
@@ -163,7 +180,7 @@
     21,
     14,
     34,
-    2
+    9
   ],
   "awin": {
     "d28": {
