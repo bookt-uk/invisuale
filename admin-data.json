@@ -1,19 +1,27 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-29 09:23 UTC",
+  "updated": "2026-12-29 17:52 UTC",
   "stale": false,
   "totals": {
-    "visitors": 783,
-    "pageviews": 784,
-    "sessions": 784,
-    "views24h": 27
+    "visitors": 785,
+    "pageviews": 786,
+    "sessions": 786,
+    "views24h": 29
   },
   "today": {
     "date": "2026-12-29",
-    "visitors": 7,
-    "views": 7,
-    "sessions": 7,
+    "visitors": 9,
+    "views": 9,
+    "sessions": 9,
     "pages": [
+      [
+        "/categories/broadband-phone-contracts.html",
+        1
+      ],
+      [
+        "/categories/services-contracts.html",
+        1
+      ],
       [
         "/deals/chad-valley-wooden-pet-care-toy-set-includes-soft-toy-accs-f.html",
         1
@@ -25,39 +33,31 @@
       [
         "/deals/solo-14-nights-pattaya-thailand-from-london-gatwick-sawasdee.html",
         1
-      ],
-      [
-        "/deals/unleaded-petrol-1-349-premier-unleaded-1-489-premium-diesel.html",
-        1
-      ],
-      [
-        "/deals/worcester-bosch-greenstar-4000-25kw-combi-gas-boiler-7733600.html",
-        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        7
+        9
       ]
     ],
     "countries": [
       [
+        "United States",
+        5,
+        "US"
+      ],
+      [
         "Singapore",
         4,
         "SG"
-      ],
-      [
-        "United States",
-        3,
-        "US"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      773
+      775
     ],
     [
       "Google",
@@ -84,7 +84,7 @@
     ],
     [
       "United States",
-      75,
+      77,
       "US"
     ],
     [
@@ -108,9 +108,9 @@
       "HK"
     ],
     [
-      "South Korea",
+      "(not set)",
       5,
-      "KR"
+      "(not set)"
     ]
   ],
   "pages": [
@@ -176,7 +176,7 @@
     14,
     34,
     20,
-    7
+    9
   ],
   "awin": {
     "d28": {
