@@ -1,67 +1,30 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-28 16:18 UTC",
+  "updated": "2026-12-29 01:45 UTC",
   "stale": false,
   "totals": {
-    "visitors": 860,
-    "pageviews": 865,
-    "sessions": 862,
-    "views24h": 43
+    "visitors": 776,
+    "pageviews": 777,
+    "sessions": 777,
+    "views24h": 20
   },
   "today": {
-    "date": "2026-12-28",
-    "visitors": 9,
-    "views": 9,
-    "sessions": 9,
-    "pages": [
-      [
-        "/categories/groceries.html",
-        1
-      ],
-      [
-        "/deals/divinity-original-sin-2-nintendo-switch-2-edition.html",
-        1
-      ],
-      [
-        "/deals/hidden-cats-in-christmas-xbox-one-xbox-series-x-s-pc-xbox-cl.html",
-        1
-      ],
-      [
-        "/deals/regatta-men-s-aldthorn-padded-jacket-denin-navy-water-repell.html",
-        1
-      ],
-      [
-        "/deals/regatta-men-s-nyborg-quilted-padded-jacket-in-4-colours-with.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        9
-      ]
-    ],
-    "countries": [
-      [
-        "Singapore",
-        6,
-        "SG"
-      ],
-      [
-        "United States",
-        3,
-        "US"
-      ]
-    ]
+    "date": "2026-12-29",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      847
+      766
     ],
     [
       "Google",
-      8
+      6
     ],
     [
       "google.com",
@@ -72,10 +35,6 @@
       1
     ],
     [
-      "bizidex",
-      1
-    ],
-    [
       "serpcraft.online",
       1
     ]
@@ -83,12 +42,12 @@
   "countries": [
     [
       "Singapore",
-      713,
+      630,
       "SG"
     ],
     [
       "United States",
-      73,
+      72,
       "US"
     ],
     [
@@ -98,12 +57,12 @@
     ],
     [
       "United Kingdom",
-      12,
+      10,
       "GB"
     ],
     [
       "Japan",
-      8,
+      9,
       "JP"
     ],
     [
@@ -112,27 +71,35 @@
       "HK"
     ],
     [
-      "(not set)",
+      "South Korea",
       5,
-      "(not set)"
+      "KR"
     ]
   ],
   "pages": [
     [
       "/",
-      46
+      42
     ],
     [
       "/categories/electronics.html",
-      9
-    ],
-    [
-      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
       8
     ],
     [
       "/categories/gaming.html",
-      7
+      6
+    ],
+    [
+      "/codes/",
+      6
+    ],
+    [
+      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
+      6
+    ],
+    [
+      "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
+      6
     ],
     [
       "/brands/",
@@ -141,18 +108,9 @@
     [
       "/categories/fashion-accessories.html",
       5
-    ],
-    [
-      "/categories/groceries.html",
-      5
-    ],
-    [
-      "/categories/health-beauty.html",
-      5
     ]
   ],
   "daily": [
-    99,
     30,
     47,
     30,
@@ -180,17 +138,17 @@
     21,
     14,
     34,
-    9
+    20
   ],
   "awin": {
     "d28": {
-      "clicks": 20,
+      "clicks": 19,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
     },
     "all": {
-      "clicks": 239,
+      "clicks": 240,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -204,14 +162,14 @@
         0.0
       ],
       [
-        "AATU Dog and Cat Food",
+        "Compare Parking Prices UK",
         4,
         0,
         0.0
       ],
       [
-        "Compare Parking Prices UK",
-        4,
+        "AATU Dog and Cat Food",
+        3,
         0,
         0.0
       ],
@@ -222,14 +180,20 @@
         0.0
       ],
       [
-        "Mystery Box Shop",
+        "8wines UK",
         2,
         0,
         0.0
       ],
       [
-        "8wines UK",
-        2,
+        "Mystery Box Shop",
+        1,
+        0,
+        0.0
+      ],
+      [
+        "Buy Me Once",
+        1,
         0,
         0.0
       ],
