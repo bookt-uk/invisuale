@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-29 17:52 UTC",
+  "updated": "2026-12-29 23:26 UTC",
   "stale": false,
   "totals": {
-    "visitors": 785,
-    "pageviews": 786,
-    "sessions": 786,
-    "views24h": 29
+    "visitors": 786,
+    "pageviews": 787,
+    "sessions": 787,
+    "views24h": 30
   },
   "today": {
     "date": "2026-12-29",
-    "visitors": 9,
-    "views": 9,
-    "sessions": 9,
+    "visitors": 10,
+    "views": 10,
+    "sessions": 10,
     "pages": [
       [
         "/categories/broadband-phone-contracts.html",
@@ -23,28 +23,28 @@
         1
       ],
       [
+        "/deals/acer-connect-enduro-m3-5g-wi-fi-6-ruggedised-mobile-hotspot.html",
+        1
+      ],
+      [
         "/deals/chad-valley-wooden-pet-care-toy-set-includes-soft-toy-accs-f.html",
         1
       ],
       [
         "/deals/ribena-blackcurrant-juice-drink-cartons-multipack-24-x-250ml.html",
         1
-      ],
-      [
-        "/deals/solo-14-nights-pattaya-thailand-from-london-gatwick-sawasdee.html",
-        1
       ]
     ],
     "sources": [
       [
         "Direct",
-        9
+        10
       ]
     ],
     "countries": [
       [
         "United States",
-        5,
+        6,
         "US"
       ],
       [
@@ -57,7 +57,7 @@
   "sources": [
     [
       "Direct",
-      775
+      776
     ],
     [
       "Google",
@@ -84,7 +84,7 @@
     ],
     [
       "United States",
-      77,
+      78,
       "US"
     ],
     [
@@ -176,17 +176,17 @@
     14,
     34,
     20,
-    9
+    10
   ],
   "awin": {
     "d28": {
-      "clicks": 19,
+      "clicks": 24,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
     },
     "all": {
-      "clicks": 240,
+      "clicks": 245,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -195,18 +195,24 @@
     "brands": [
       [
         "Bunches.co.uk",
-        5,
+        6,
         0,
         0.0
       ],
       [
         "Compare Parking Prices UK",
-        4,
+        5,
         0,
         0.0
       ],
       [
         "AATU Dog and Cat Food",
+        4,
+        0,
+        0.0
+      ],
+      [
+        "8wines UK",
         3,
         0,
         0.0
@@ -218,14 +224,8 @@
         0.0
       ],
       [
-        "8wines UK",
-        2,
-        0,
-        0.0
-      ],
-      [
         "Mystery Box Shop",
-        1,
+        2,
         0,
         0.0
       ],
