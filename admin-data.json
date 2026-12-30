@@ -1,67 +1,30 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-29 23:26 UTC",
+  "updated": "2026-12-30 05:59 UTC",
   "stale": false,
   "totals": {
-    "visitors": 786,
-    "pageviews": 787,
-    "sessions": 787,
-    "views24h": 30
+    "visitors": 756,
+    "pageviews": 757,
+    "sessions": 757,
+    "views24h": 10
   },
   "today": {
-    "date": "2026-12-29",
-    "visitors": 10,
-    "views": 10,
-    "sessions": 10,
-    "pages": [
-      [
-        "/categories/broadband-phone-contracts.html",
-        1
-      ],
-      [
-        "/categories/services-contracts.html",
-        1
-      ],
-      [
-        "/deals/acer-connect-enduro-m3-5g-wi-fi-6-ruggedised-mobile-hotspot.html",
-        1
-      ],
-      [
-        "/deals/chad-valley-wooden-pet-care-toy-set-includes-soft-toy-accs-f.html",
-        1
-      ],
-      [
-        "/deals/ribena-blackcurrant-juice-drink-cartons-multipack-24-x-250ml.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        10
-      ]
-    ],
-    "countries": [
-      [
-        "United States",
-        6,
-        "US"
-      ],
-      [
-        "Singapore",
-        4,
-        "SG"
-      ]
-    ]
+    "date": "2026-12-30",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      776
+      749
     ],
     [
       "Google",
-      6
+      3
     ],
     [
       "google.com",
@@ -79,23 +42,18 @@
   "countries": [
     [
       "Singapore",
-      634,
+      609,
       "SG"
     ],
     [
       "United States",
-      78,
+      77,
       "US"
     ],
     [
       "China",
       27,
       "CN"
-    ],
-    [
-      "United Kingdom",
-      10,
-      "GB"
     ],
     [
       "Japan",
@@ -108,6 +66,11 @@
       "HK"
     ],
     [
+      "United Kingdom",
+      6,
+      "GB"
+    ],
+    [
       "(not set)",
       5,
       "(not set)"
@@ -116,7 +79,7 @@
   "pages": [
     [
       "/",
-      42
+      41
     ],
     [
       "/categories/electronics.html",
@@ -131,24 +94,23 @@
       6
     ],
     [
-      "/deals/armageddon-warhammer-40-000-11th-edition-pre-order-20th-june.html",
-      6
-    ],
-    [
-      "/deals/blueendless-mac-909-mac-mini-m4-m4-pro-dock-with-nvme-ssd-en.html",
-      6
-    ],
-    [
       "/guides/",
       6
     ],
     [
       "/brands/",
       5
+    ],
+    [
+      "/categories/broadband-phone-contracts.html",
+      5
+    ],
+    [
+      "/categories/fashion-accessories.html",
+      5
     ]
   ],
   "daily": [
-    30,
     47,
     30,
     40,
@@ -180,7 +142,7 @@
   ],
   "awin": {
     "d28": {
-      "clicks": 24,
+      "clicks": 22,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -214,12 +176,6 @@
       [
         "8wines UK",
         3,
-        0,
-        0.0
-      ],
-      [
-        "Suttons",
-        2,
         0,
         0.0
       ],
