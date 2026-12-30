@@ -1,26 +1,60 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-30 05:59 UTC",
+  "updated": "2026-12-30 14:03 UTC",
   "stale": false,
   "totals": {
-    "visitors": 756,
-    "pageviews": 757,
-    "sessions": 757,
-    "views24h": 10
+    "visitors": 759,
+    "pageviews": 760,
+    "sessions": 760,
+    "views24h": 13
   },
   "today": {
     "date": "2026-12-30",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 3,
+    "views": 3,
+    "sessions": 3,
+    "pages": [
+      [
+        "/brands/",
+        1
+      ],
+      [
+        "/categories/car-motorcycle.html",
+        1
+      ],
+      [
+        "/categories/electronics.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        3
+      ]
+    ],
+    "countries": [
+      [
+        "China",
+        1,
+        "CN"
+      ],
+      [
+        "Germany",
+        1,
+        "DE"
+      ],
+      [
+        "United States",
+        1,
+        "US"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      749
+      752
     ],
     [
       "Google",
@@ -47,12 +81,12 @@
     ],
     [
       "United States",
-      77,
+      78,
       "US"
     ],
     [
       "China",
-      27,
+      28,
       "CN"
     ],
     [
@@ -83,7 +117,11 @@
     ],
     [
       "/categories/electronics.html",
-      8
+      9
+    ],
+    [
+      "/brands/",
+      6
     ],
     [
       "/categories/gaming.html",
@@ -96,10 +134,6 @@
     [
       "/guides/",
       6
-    ],
-    [
-      "/brands/",
-      5
     ],
     [
       "/categories/broadband-phone-contracts.html",
@@ -138,7 +172,8 @@
     14,
     34,
     20,
-    10
+    10,
+    3
   ],
   "awin": {
     "d28": {
