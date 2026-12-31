@@ -1,21 +1,29 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-31 12:08 UTC",
+  "updated": "2026-12-31 20:52 UTC",
   "stale": false,
   "totals": {
-    "visitors": 718,
-    "pageviews": 719,
-    "sessions": 719,
-    "views24h": 9
+    "visitors": 721,
+    "pageviews": 722,
+    "sessions": 722,
+    "views24h": 12
   },
   "today": {
     "date": "2026-12-31",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 5,
+    "views": 5,
+    "sessions": 5,
     "pages": [
       [
         "/",
+        2
+      ],
+      [
+        "/categories/fashion-accessories.html",
+        1
+      ],
+      [
+        "/categories/groceries.html",
         1
       ],
       [
@@ -26,10 +34,15 @@
     "sources": [
       [
         "Direct",
-        2
+        5
       ]
     ],
     "countries": [
+      [
+        "United States",
+        3,
+        "US"
+      ],
       [
         "Hong Kong",
         1,
@@ -45,7 +58,7 @@
   "sources": [
     [
       "Direct",
-      714
+      717
     ],
     [
       "google.com",
@@ -68,7 +81,7 @@
     ],
     [
       "United States",
-      76,
+      79,
       "US"
     ],
     [
@@ -100,7 +113,7 @@
   "pages": [
     [
       "/",
-      41
+      42
     ],
     [
       "/categories/electronics.html",
@@ -111,7 +124,15 @@
       7
     ],
     [
+      "/categories/fashion-accessories.html",
+      6
+    ],
+    [
       "/categories/gaming.html",
+      6
+    ],
+    [
+      "/categories/groceries.html",
       6
     ],
     [
@@ -120,14 +141,6 @@
     ],
     [
       "/categories/family-kids.html",
-      5
-    ],
-    [
-      "/categories/fashion-accessories.html",
-      5
-    ],
-    [
-      "/categories/groceries.html",
       5
     ]
   ],
@@ -160,7 +173,7 @@
     20,
     10,
     7,
-    2
+    5
   ],
   "awin": {
     "d28": {
