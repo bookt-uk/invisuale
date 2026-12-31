@@ -1,64 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-30 20:42 UTC",
+  "updated": "2026-12-31 02:28 UTC",
   "stale": false,
   "totals": {
-    "visitors": 759,
-    "pageviews": 760,
-    "sessions": 760,
-    "views24h": 13
+    "visitors": 716,
+    "pageviews": 717,
+    "sessions": 717,
+    "views24h": 7
   },
   "today": {
-    "date": "2026-12-30",
-    "visitors": 3,
-    "views": 3,
-    "sessions": 3,
-    "pages": [
-      [
-        "/brands/",
-        1
-      ],
-      [
-        "/categories/car-motorcycle.html",
-        1
-      ],
-      [
-        "/categories/electronics.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        3
-      ]
-    ],
-    "countries": [
-      [
-        "China",
-        1,
-        "CN"
-      ],
-      [
-        "Germany",
-        1,
-        "DE"
-      ],
-      [
-        "United States",
-        1,
-        "US"
-      ]
-    ]
+    "date": "2026-12-31",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      752
-    ],
-    [
-      "Google",
-      3
+      712
     ],
     [
       "google.com",
@@ -76,12 +38,12 @@
   "countries": [
     [
       "Singapore",
-      609,
+      569,
       "SG"
     ],
     [
       "United States",
-      78,
+      76,
       "US"
     ],
     [
@@ -95,14 +57,14 @@
       "JP"
     ],
     [
-      "Hong Kong",
+      "Germany",
       6,
-      "HK"
+      "DE"
     ],
     [
-      "United Kingdom",
+      "South Korea",
       6,
-      "GB"
+      "KR"
     ],
     [
       "(not set)",
@@ -113,7 +75,7 @@
   "pages": [
     [
       "/",
-      41
+      40
     ],
     [
       "/categories/electronics.html",
@@ -121,18 +83,10 @@
     ],
     [
       "/brands/",
-      6
+      7
     ],
     [
       "/categories/gaming.html",
-      6
-    ],
-    [
-      "/codes/",
-      6
-    ],
-    [
-      "/guides/",
       6
     ],
     [
@@ -140,12 +94,19 @@
       5
     ],
     [
+      "/categories/family-kids.html",
+      5
+    ],
+    [
       "/categories/fashion-accessories.html",
+      5
+    ],
+    [
+      "/categories/groceries.html",
       5
     ]
   ],
   "daily": [
-    47,
     30,
     40,
     98,
@@ -173,11 +134,11 @@
     34,
     20,
     10,
-    3
+    7
   ],
   "awin": {
     "d28": {
-      "clicks": 22,
+      "clicks": 21,
       "sales": 0,
       "value": 0.0,
       "commission": 0.0
@@ -197,13 +158,13 @@
         0.0
       ],
       [
-        "Compare Parking Prices UK",
-        5,
+        "AATU Dog and Cat Food",
+        4,
         0,
         0.0
       ],
       [
-        "AATU Dog and Cat Food",
+        "Compare Parking Prices UK",
         4,
         0,
         0.0
