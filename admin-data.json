@@ -1,26 +1,51 @@
 {
   "range": "Last 28 days",
-  "updated": "2026-12-31 02:28 UTC",
+  "updated": "2026-12-31 12:08 UTC",
   "stale": false,
   "totals": {
-    "visitors": 716,
-    "pageviews": 717,
-    "sessions": 717,
-    "views24h": 7
+    "visitors": 718,
+    "pageviews": 719,
+    "sessions": 719,
+    "views24h": 9
   },
   "today": {
     "date": "2026-12-31",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
+    "pages": [
+      [
+        "/",
+        1
+      ],
+      [
+        "/deals/thermalright-assassin-king-120-se-white-argb-cpu-air-cooler.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        2
+      ]
+    ],
+    "countries": [
+      [
+        "Hong Kong",
+        1,
+        "HK"
+      ],
+      [
+        "Singapore",
+        1,
+        "SG"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      712
+      714
     ],
     [
       "google.com",
@@ -38,7 +63,7 @@
   "countries": [
     [
       "Singapore",
-      569,
+      570,
       "SG"
     ],
     [
@@ -62,20 +87,20 @@
       "DE"
     ],
     [
+      "Hong Kong",
+      6,
+      "HK"
+    ],
+    [
       "South Korea",
       6,
       "KR"
-    ],
-    [
-      "(not set)",
-      5,
-      "(not set)"
     ]
   ],
   "pages": [
     [
       "/",
-      40
+      41
     ],
     [
       "/categories/electronics.html",
@@ -134,7 +159,8 @@
     34,
     20,
     10,
-    7
+    7,
+    2
   ],
   "awin": {
     "d28": {
