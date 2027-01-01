@@ -1,26 +1,69 @@
 {
   "range": "Last 28 days",
-  "updated": "2027-01-01 02:38 UTC",
+  "updated": "2027-01-01 12:36 UTC",
   "stale": false,
   "totals": {
-    "visitors": 726,
-    "pageviews": 727,
-    "sessions": 727,
-    "views24h": 40
+    "visitors": 734,
+    "pageviews": 735,
+    "sessions": 733,
+    "views24h": 48
   },
   "today": {
     "date": "2027-01-01",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 8,
+    "views": 8,
+    "sessions": 8,
+    "pages": [
+      [
+        "/",
+        4
+      ],
+      [
+        "/deals/halfords-advanced-121-piece-mobile-car-maintenance-tool-kit.html",
+        2
+      ],
+      [
+        "/deals/2-rolls-duct-tape-silver-grey-48mm-x-28m-210-repair-tape-sol.html",
+        1
+      ],
+      [
+        "/deals/elegance-toilet-rolls-24-in-sunderland.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        8
+      ]
+    ],
+    "countries": [
+      [
+        "France",
+        4,
+        "FR"
+      ],
+      [
+        "United States",
+        2,
+        "US"
+      ],
+      [
+        "China",
+        1,
+        "CN"
+      ],
+      [
+        "Singapore",
+        1,
+        "SG"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      722
+      730
     ],
     [
       "google.com",
@@ -38,23 +81,28 @@
   "countries": [
     [
       "Singapore",
-      579,
+      580,
       "SG"
     ],
     [
       "United States",
-      78,
+      80,
       "US"
     ],
     [
       "China",
-      26,
+      27,
       "CN"
     ],
     [
       "Japan",
       9,
       "JP"
+    ],
+    [
+      "France",
+      6,
+      "FR"
     ],
     [
       "Germany",
@@ -65,17 +113,12 @@
       "Hong Kong",
       6,
       "HK"
-    ],
-    [
-      "South Korea",
-      6,
-      "KR"
     ]
   ],
   "pages": [
     [
       "/",
-      42
+      46
     ],
     [
       "/categories/electronics.html",
@@ -134,7 +177,8 @@
     20,
     10,
     7,
-    40
+    40,
+    8
   ],
   "awin": {
     "d28": {
