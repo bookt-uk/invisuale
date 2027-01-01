@@ -1,18 +1,18 @@
 {
   "range": "Last 28 days",
-  "updated": "2027-01-01 12:36 UTC",
+  "updated": "2027-01-01 21:15 UTC",
   "stale": false,
   "totals": {
-    "visitors": 734,
-    "pageviews": 735,
-    "sessions": 733,
-    "views24h": 48
+    "visitors": 736,
+    "pageviews": 737,
+    "sessions": 735,
+    "views24h": 50
   },
   "today": {
     "date": "2027-01-01",
-    "visitors": 8,
-    "views": 8,
-    "sessions": 8,
+    "visitors": 10,
+    "views": 10,
+    "sessions": 10,
     "pages": [
       [
         "/",
@@ -21,6 +21,10 @@
       [
         "/deals/halfords-advanced-121-piece-mobile-car-maintenance-tool-kit.html",
         2
+      ],
+      [
+        "/categories/home-living.html",
+        1
       ],
       [
         "/deals/2-rolls-duct-tape-silver-grey-48mm-x-28m-210-repair-tape-sol.html",
@@ -34,7 +38,7 @@
     "sources": [
       [
         "Direct",
-        8
+        10
       ]
     ],
     "countries": [
@@ -42,6 +46,11 @@
         "France",
         4,
         "FR"
+      ],
+      [
+        "Singapore",
+        2,
+        "SG"
       ],
       [
         "United States",
@@ -54,16 +63,16 @@
         "CN"
       ],
       [
-        "Singapore",
+        "Hong Kong",
         1,
-        "SG"
+        "HK"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      730
+      732
     ],
     [
       "google.com",
@@ -81,7 +90,7 @@
   "countries": [
     [
       "Singapore",
-      580,
+      581,
       "SG"
     ],
     [
@@ -100,6 +109,11 @@
       "JP"
     ],
     [
+      "Hong Kong",
+      7,
+      "HK"
+    ],
+    [
       "France",
       6,
       "FR"
@@ -108,11 +122,6 @@
       "Germany",
       6,
       "DE"
-    ],
-    [
-      "Hong Kong",
-      6,
-      "HK"
     ]
   ],
   "pages": [
@@ -178,7 +187,7 @@
     10,
     7,
     40,
-    8
+    10
   ],
   "awin": {
     "d28": {
