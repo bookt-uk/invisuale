@@ -1,26 +1,51 @@
 {
   "range": "Last 28 days",
-  "updated": "2027-01-02 02:37 UTC",
+  "updated": "2027-01-02 11:17 UTC",
   "stale": false,
   "totals": {
-    "visitors": 697,
-    "pageviews": 698,
-    "sessions": 696,
-    "views24h": 11
+    "visitors": 699,
+    "pageviews": 700,
+    "sessions": 699,
+    "views24h": 13
   },
   "today": {
     "date": "2027-01-02",
-    "visitors": 0,
-    "views": 0,
-    "sessions": 0,
-    "pages": [],
-    "sources": [],
-    "countries": []
+    "visitors": 2,
+    "views": 2,
+    "sessions": 2,
+    "pages": [
+      [
+        "/brands/mychway.html",
+        1
+      ],
+      [
+        "/deals/sale-further-reductions-new-styles-added-women-s-men-s-kids.html",
+        1
+      ]
+    ],
+    "sources": [
+      [
+        "Direct",
+        2
+      ]
+    ],
+    "countries": [
+      [
+        "Singapore",
+        1,
+        "SG"
+      ],
+      [
+        "United States",
+        1,
+        "US"
+      ]
+    ]
   },
   "sources": [
     [
       "Direct",
-      693
+      695
     ],
     [
       "google.com",
@@ -38,12 +63,12 @@
   "countries": [
     [
       "Singapore",
-      549,
+      550,
       "SG"
     ],
     [
       "United States",
-      76,
+      77,
       "US"
     ],
     [
@@ -94,15 +119,15 @@
       6
     ],
     [
+      "/brands/mychway.html",
+      5
+    ],
+    [
       "/categories/groceries.html",
       5
     ],
     [
       "/categories/health-beauty.html",
-      5
-    ],
-    [
-      "/categories/home-living.html",
       5
     ]
   ],
@@ -134,7 +159,8 @@
     10,
     7,
     40,
-    11
+    11,
+    2
   ],
   "awin": {
     "d28": {
