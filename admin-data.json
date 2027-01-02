@@ -1,78 +1,26 @@
 {
   "range": "Last 28 days",
-  "updated": "2027-01-01 21:15 UTC",
+  "updated": "2027-01-02 02:37 UTC",
   "stale": false,
   "totals": {
-    "visitors": 736,
-    "pageviews": 737,
-    "sessions": 735,
-    "views24h": 50
+    "visitors": 697,
+    "pageviews": 698,
+    "sessions": 696,
+    "views24h": 11
   },
   "today": {
-    "date": "2027-01-01",
-    "visitors": 10,
-    "views": 10,
-    "sessions": 10,
-    "pages": [
-      [
-        "/",
-        4
-      ],
-      [
-        "/deals/halfords-advanced-121-piece-mobile-car-maintenance-tool-kit.html",
-        2
-      ],
-      [
-        "/categories/home-living.html",
-        1
-      ],
-      [
-        "/deals/2-rolls-duct-tape-silver-grey-48mm-x-28m-210-repair-tape-sol.html",
-        1
-      ],
-      [
-        "/deals/elegance-toilet-rolls-24-in-sunderland.html",
-        1
-      ]
-    ],
-    "sources": [
-      [
-        "Direct",
-        10
-      ]
-    ],
-    "countries": [
-      [
-        "France",
-        4,
-        "FR"
-      ],
-      [
-        "Singapore",
-        2,
-        "SG"
-      ],
-      [
-        "United States",
-        2,
-        "US"
-      ],
-      [
-        "China",
-        1,
-        "CN"
-      ],
-      [
-        "Hong Kong",
-        1,
-        "HK"
-      ]
-    ]
+    "date": "2027-01-02",
+    "visitors": 0,
+    "views": 0,
+    "sessions": 0,
+    "pages": [],
+    "sources": [],
+    "countries": []
   },
   "sources": [
     [
       "Direct",
-      732
+      693
     ],
     [
       "google.com",
@@ -90,12 +38,12 @@
   "countries": [
     [
       "Singapore",
-      581,
+      549,
       "SG"
     ],
     [
       "United States",
-      80,
+      76,
       "US"
     ],
     [
@@ -105,7 +53,7 @@
     ],
     [
       "Japan",
-      9,
+      8,
       "JP"
     ],
     [
@@ -119,15 +67,15 @@
       "FR"
     ],
     [
-      "Germany",
-      6,
-      "DE"
+      "(not set)",
+      5,
+      "(not set)"
     ]
   ],
   "pages": [
     [
       "/",
-      46
+      44
     ],
     [
       "/categories/electronics.html",
@@ -135,7 +83,7 @@
     ],
     [
       "/brands/",
-      7
+      6
     ],
     [
       "/categories/fashion-accessories.html",
@@ -146,20 +94,19 @@
       6
     ],
     [
-      "/categories/broadband-phone-contracts.html",
-      5
-    ],
-    [
-      "/categories/family-kids.html",
-      5
-    ],
-    [
       "/categories/groceries.html",
+      5
+    ],
+    [
+      "/categories/health-beauty.html",
+      5
+    ],
+    [
+      "/categories/home-living.html",
       5
     ]
   ],
   "daily": [
-    40,
     98,
     24,
     15,
@@ -187,7 +134,7 @@
     10,
     7,
     40,
-    10
+    11
   ],
   "awin": {
     "d28": {
