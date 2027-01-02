@@ -1,51 +1,68 @@
 {
   "range": "Last 28 days",
-  "updated": "2027-01-02 11:17 UTC",
+  "updated": "2027-01-02 18:12 UTC",
   "stale": false,
   "totals": {
-    "visitors": 699,
-    "pageviews": 700,
-    "sessions": 699,
-    "views24h": 13
+    "visitors": 704,
+    "pageviews": 705,
+    "sessions": 704,
+    "views24h": 18
   },
   "today": {
     "date": "2027-01-02",
-    "visitors": 2,
-    "views": 2,
-    "sessions": 2,
+    "visitors": 7,
+    "views": 7,
+    "sessions": 7,
     "pages": [
       [
         "/brands/mychway.html",
         1
       ],
       [
-        "/deals/sale-further-reductions-new-styles-added-women-s-men-s-kids.html",
+        "/categories/electronics.html",
+        1
+      ],
+      [
+        "/codes/",
+        1
+      ],
+      [
+        "/deals/laphroaig-30-year-old-2024-release-70cl-whisky-48-5-abv.html",
+        1
+      ],
+      [
+        "/deals/ryzen-9-9950x3d-amd-cpu-new-gaming-cpu-processor-16-core-32.html",
         1
       ]
     ],
     "sources": [
       [
         "Direct",
-        2
+        7
       ]
     ],
     "countries": [
       [
         "Singapore",
-        1,
+        4,
         "SG"
       ],
       [
         "United States",
-        1,
+        2,
         "US"
+      ],
+      [
+        "China",
+        1,
+        "CN"
       ]
     ]
   },
   "sources": [
     [
       "Direct",
-      695
+      700
     ],
     [
       "google.com",
@@ -63,17 +80,17 @@
   "countries": [
     [
       "Singapore",
-      550,
+      553,
       "SG"
     ],
     [
       "United States",
-      77,
+      78,
       "US"
     ],
     [
       "China",
-      27,
+      28,
       "CN"
     ],
     [
@@ -104,7 +121,7 @@
     ],
     [
       "/categories/electronics.html",
-      9
+      10
     ],
     [
       "/brands/",
@@ -119,15 +136,15 @@
       6
     ],
     [
+      "/codes/",
+      6
+    ],
+    [
       "/brands/mychway.html",
       5
     ],
     [
       "/categories/groceries.html",
-      5
-    ],
-    [
-      "/categories/health-beauty.html",
       5
     ]
   ],
@@ -160,7 +177,7 @@
     7,
     40,
     11,
-    2
+    7
   ],
   "awin": {
     "d28": {
